@@ -1,0 +1,4271 @@
+{
+  "project": {
+    "name": "KOYALI",
+    "subtitle": "Premium Residential Plots",
+    "location": "Village Koyali, Taluka Khed, District Pune, Maharashtra, India",
+    "landReference": "Gat No. 41 (Part)",
+    "sourcePdf": "KOYALI.SS.230-Model.pdf",
+    "drawingScale": "1:1000",
+    "extractionMethod": "Direct AutoCAD vector stream extraction (exact integer PDF coordinates)",
+    "pdfUnitsPerFoot": 11.230535,
+    "feetToMeters": 0.3048,
+    "roadBearingDegEastOfNorth": 10.256,
+    "totalPlots": 58,
+    "eastSidePlots": 31,
+    "westSidePlots": 27,
+    "conceptualDemoHouses": 6
+  },
+  "siteMetrics": {
+    "outerBoundaryAreaSqFt": 79052.9,
+    "outerBoundaryAreaSqM": 7344.3,
+    "outerBoundaryAreaAcres": 1.815,
+    "totalNetPlotAreaSqFt": 63997.9,
+    "totalNetPlotAreaSqM": 5945.6,
+    "totalDrawingPrintedAreaSqFt": 71081.0,
+    "totalDrawingPrintedAreaSqM": 6603.6,
+    "roadAreaSqFt": 15042.3,
+    "roadAreaSqM": 1397.5,
+    "roadLengthFt": 788.35,
+    "roadLengthM": 240.29,
+    "roadWidthFt": 19.26,
+    "roadWidthM": 5.87,
+    "roadLoadingRatio": 1.1107,
+    "actualPlotPlusRoadSqFt": 79040.3,
+    "note": "Exact site geometry: 19.08 ft (5.82 m) central road. No road median is placed because verified road width (< 9 m) cannot safely accommodate one."
+  },
+  "outerBoundary": [
+    [
+      36.368,
+      -110.2303
+    ],
+    [
+      7.4364,
+      -121.6564
+    ],
+    [
+      -36.368,
+      120.2722
+    ],
+    [
+      -5.618,
+      121.6564
+    ]
+  ],
+  "roadPolygon": [
+    [
+      -4.3153,
+      52.9371
+    ],
+    [
+      -2.9583,
+      45.4464
+    ],
+    [
+      -1.6013,
+      37.9557
+    ],
+    [
+      -0.2443,
+      30.4378
+    ],
+    [
+      1.1128,
+      22.9471
+    ],
+    [
+      2.4698,
+      15.4564
+    ],
+    [
+      3.8268,
+      7.9385
+    ],
+    [
+      5.1838,
+      0.4478
+    ],
+    [
+      6.5408,
+      -7.0429
+    ],
+    [
+      7.8978,
+      -14.5336
+    ],
+    [
+      9.2548,
+      -22.0515
+    ],
+    [
+      10.6119,
+      -29.5422
+    ],
+    [
+      11.9689,
+      -37.0329
+    ],
+    [
+      13.3259,
+      -44.5508
+    ],
+    [
+      14.6829,
+      -52.0415
+    ],
+    [
+      16.0399,
+      -59.5322
+    ],
+    [
+      17.3969,
+      -67.023
+    ],
+    [
+      18.7539,
+      -74.5408
+    ],
+    [
+      20.111,
+      -82.0315
+    ],
+    [
+      21.468,
+      -89.5223
+    ],
+    [
+      22.825,
+      -97.0401
+    ],
+    [
+      24.182,
+      -104.5308
+    ],
+    [
+      25.9461,
+      -114.3285
+    ],
+    [
+      20.4366,
+      -116.4997
+    ],
+    [
+      18.0212,
+      -103.1467
+    ],
+    [
+      16.3927,
+      -94.1361
+    ],
+    [
+      14.7643,
+      -85.1527
+    ],
+    [
+      13.1359,
+      -76.1421
+    ],
+    [
+      11.5075,
+      -67.1587
+    ],
+    [
+      9.8791,
+      -58.1481
+    ],
+    [
+      8.2506,
+      -49.1646
+    ],
+    [
+      6.6222,
+      -40.1541
+    ],
+    [
+      4.9938,
+      -31.1706
+    ],
+    [
+      3.3654,
+      -22.16
+    ],
+    [
+      1.737,
+      -13.1495
+    ],
+    [
+      0.1086,
+      -4.166
+    ],
+    [
+      -1.5199,
+      4.8445
+    ],
+    [
+      -3.1483,
+      13.828
+    ],
+    [
+      -4.7767,
+      22.8386
+    ],
+    [
+      -6.4051,
+      31.822
+    ],
+    [
+      -8.0335,
+      40.8326
+    ],
+    [
+      -9.6619,
+      49.816
+    ],
+    [
+      -11.2904,
+      58.8266
+    ],
+    [
+      -12.9188,
+      67.81
+    ],
+    [
+      -14.5472,
+      76.8206
+    ],
+    [
+      -16.1756,
+      85.804
+    ],
+    [
+      -17.804,
+      94.8146
+    ],
+    [
+      -19.4324,
+      103.8252
+    ],
+    [
+      -21.0609,
+      112.8086
+    ],
+    [
+      -22.5264,
+      120.8964
+    ],
+    [
+      -16.6641,
+      121.1678
+    ],
+    [
+      -15.1714,
+      112.9172
+    ],
+    [
+      -13.8144,
+      105.4265
+    ],
+    [
+      -12.4574,
+      97.9357
+    ],
+    [
+      -11.1004,
+      90.445
+    ],
+    [
+      -9.7434,
+      82.9272
+    ],
+    [
+      -8.3864,
+      75.4364
+    ],
+    [
+      -7.0293,
+      67.9457
+    ],
+    [
+      -5.6723,
+      60.4279
+    ]
+  ],
+  "roadEdges": {
+    "southEast": [
+      -16.6641,
+      121.1678
+    ],
+    "southWest": [
+      -22.5264,
+      120.8964
+    ],
+    "northEast": [
+      25.9461,
+      -114.3285
+    ],
+    "northWest": [
+      20.4366,
+      -116.4997
+    ],
+    "centerSouth": [
+      -19.5953,
+      121.0321
+    ],
+    "centerNorth": [
+      23.1913,
+      -115.4141
+    ]
+  },
+  "plots": [
+    {
+      "id": "PLOT-01",
+      "plotNumber": 1,
+      "label": "PLOT 01",
+      "side": "east",
+      "isIrregular": true,
+      "polygon": [
+        [
+          36.368,
+          -110.2303
+        ],
+        [
+          25.9461,
+          -114.3285
+        ],
+        [
+          24.182,
+          -104.5308
+        ],
+        [
+          34.9838,
+          -102.5767
+        ]
+      ],
+      "centroid": [
+        30.37,
+        -107.9166
+      ],
+      "roadAccessPoint": [
+        25.0641,
+        -109.4297
+      ],
+      "roadEdge": [
+        [
+          25.9461,
+          -114.3285
+        ],
+        [
+          24.182,
+          -104.5308
+        ]
+      ],
+      "frontageFt": 32.66,
+      "rearFt": 25.52,
+      "depthFt": 36.38,
+      "depthLeftFt": 36.01,
+      "depthRightFt": 36.74,
+      "frontageM": 9.955,
+      "depthM": 11.088,
+      "dimensionsLabel": "32'-8\" \u00d7 36'-5\"",
+      "areaSqFt": 1048.0,
+      "areaSqM": 97.36,
+      "drawingPrintedAreaSqFt": 1155.0,
+      "drawingPrintedAreaSqM": 107.3,
+      "facingDirection": "WNW (Road Facing)",
+      "facingCardinal": "West",
+      "roadWidthFt": 19.08,
+      "roadWidthM": 5.81,
+      "developmentStatus": "Vacant Residential Plot",
+      "availabilityStatus": "Contact for details",
+      "price": null,
+      "priceLabel": "Contact for details",
+      "associatedBuilding": null,
+      "associatedBuildingStyle": null,
+      "verificationFlags": [
+        "Irregular corner/boundary plot \u2014 verify all 4 boundary lengths against stamped AutoCAD DWG.",
+        "Drawing prints saleable/gross area (~11.1% loading over net polygon area). Confirm FSI/carpet vs saleable area convention."
+      ]
+    },
+    {
+      "id": "PLOT-02",
+      "plotNumber": 2,
+      "label": "PLOT 02",
+      "side": "east",
+      "isIrregular": false,
+      "polygon": [
+        [
+          34.9838,
+          -102.5767
+        ],
+        [
+          24.182,
+          -104.5308
+        ],
+        [
+          22.825,
+          -97.0401
+        ],
+        [
+          33.6268,
+          -95.086
+        ]
+      ],
+      "centroid": [
+        28.9044,
+        -99.8084
+      ],
+      "roadAccessPoint": [
+        23.5035,
+        -100.7854
+      ],
+      "roadEdge": [
+        [
+          24.182,
+          -104.5308
+        ],
+        [
+          22.825,
+          -97.0401
+        ]
+      ],
+      "frontageFt": 24.98,
+      "rearFt": 24.98,
+      "depthFt": 36.01,
+      "depthLeftFt": 36.01,
+      "depthRightFt": 36.01,
+      "frontageM": 7.613,
+      "depthM": 10.977,
+      "dimensionsLabel": "25' \u00d7 36'",
+      "areaSqFt": 899.5,
+      "areaSqM": 83.57,
+      "drawingPrintedAreaSqFt": 1000.0,
+      "drawingPrintedAreaSqM": 92.9,
+      "facingDirection": "WNW (Road Facing)",
+      "facingCardinal": "West",
+      "roadWidthFt": 19.08,
+      "roadWidthM": 5.81,
+      "developmentStatus": "Vacant Residential Plot",
+      "availabilityStatus": "Contact for details",
+      "price": null,
+      "priceLabel": "Contact for details",
+      "associatedBuilding": null,
+      "associatedBuildingStyle": null,
+      "verificationFlags": [
+        "Drawing prints saleable/gross area (~11.1% loading over net polygon area). Confirm FSI/carpet vs saleable area convention."
+      ]
+    },
+    {
+      "id": "PLOT-03",
+      "plotNumber": 3,
+      "label": "PLOT 03",
+      "side": "east",
+      "isIrregular": false,
+      "polygon": [
+        [
+          33.6268,
+          -95.086
+        ],
+        [
+          22.825,
+          -97.0401
+        ],
+        [
+          21.468,
+          -89.5223
+        ],
+        [
+          32.2698,
+          -87.5682
+        ]
+      ],
+      "centroid": [
+        27.5474,
+        -92.3041
+      ],
+      "roadAccessPoint": [
+        22.1465,
+        -93.2812
+      ],
+      "roadEdge": [
+        [
+          22.825,
+          -97.0401
+        ],
+        [
+          21.468,
+          -89.5223
+        ]
+      ],
+      "frontageFt": 25.06,
+      "rearFt": 25.06,
+      "depthFt": 36.01,
+      "depthLeftFt": 36.01,
+      "depthRightFt": 36.01,
+      "frontageM": 7.639,
+      "depthM": 10.977,
+      "dimensionsLabel": "25' \u00d7 36'",
+      "areaSqFt": 902.6,
+      "areaSqM": 83.86,
+      "drawingPrintedAreaSqFt": 1000.0,
+      "drawingPrintedAreaSqM": 92.9,
+      "facingDirection": "WNW (Road Facing)",
+      "facingCardinal": "West",
+      "roadWidthFt": 19.08,
+      "roadWidthM": 5.81,
+      "developmentStatus": "Vacant Residential Plot",
+      "availabilityStatus": "Contact for details",
+      "price": null,
+      "priceLabel": "Contact for details",
+      "associatedBuilding": null,
+      "associatedBuildingStyle": null,
+      "verificationFlags": [
+        "Drawing prints saleable/gross area (~11.1% loading over net polygon area). Confirm FSI/carpet vs saleable area convention."
+      ]
+    },
+    {
+      "id": "PLOT-04",
+      "plotNumber": 4,
+      "label": "PLOT 04",
+      "side": "east",
+      "isIrregular": false,
+      "polygon": [
+        [
+          32.2698,
+          -87.5682
+        ],
+        [
+          21.468,
+          -89.5223
+        ],
+        [
+          20.111,
+          -82.0315
+        ],
+        [
+          30.9128,
+          -80.0774
+        ]
+      ],
+      "centroid": [
+        26.1904,
+        -84.7998
+      ],
+      "roadAccessPoint": [
+        20.7895,
+        -85.7769
+      ],
+      "roadEdge": [
+        [
+          21.468,
+          -89.5223
+        ],
+        [
+          20.111,
+          -82.0315
+        ]
+      ],
+      "frontageFt": 24.98,
+      "rearFt": 24.98,
+      "depthFt": 36.01,
+      "depthLeftFt": 36.01,
+      "depthRightFt": 36.01,
+      "frontageM": 7.613,
+      "depthM": 10.977,
+      "dimensionsLabel": "25' \u00d7 36'",
+      "areaSqFt": 899.5,
+      "areaSqM": 83.57,
+      "drawingPrintedAreaSqFt": 1000.0,
+      "drawingPrintedAreaSqM": 92.9,
+      "facingDirection": "WNW (Road Facing)",
+      "facingCardinal": "West",
+      "roadWidthFt": 19.08,
+      "roadWidthM": 5.81,
+      "developmentStatus": "Vacant Residential Plot",
+      "availabilityStatus": "Contact for details",
+      "price": null,
+      "priceLabel": "Contact for details",
+      "associatedBuilding": null,
+      "associatedBuildingStyle": null,
+      "verificationFlags": [
+        "Drawing prints saleable/gross area (~11.1% loading over net polygon area). Confirm FSI/carpet vs saleable area convention."
+      ]
+    },
+    {
+      "id": "PLOT-05",
+      "plotNumber": 5,
+      "label": "PLOT 05",
+      "side": "east",
+      "isIrregular": false,
+      "polygon": [
+        [
+          30.9128,
+          -80.0774
+        ],
+        [
+          20.111,
+          -82.0315
+        ],
+        [
+          18.7539,
+          -74.5408
+        ],
+        [
+          29.5558,
+          -72.5867
+        ]
+      ],
+      "centroid": [
+        24.8334,
+        -77.3091
+      ],
+      "roadAccessPoint": [
+        19.4325,
+        -78.2861
+      ],
+      "roadEdge": [
+        [
+          20.111,
+          -82.0315
+        ],
+        [
+          18.7539,
+          -74.5408
+        ]
+      ],
+      "frontageFt": 24.98,
+      "rearFt": 24.98,
+      "depthFt": 36.01,
+      "depthLeftFt": 36.01,
+      "depthRightFt": 36.01,
+      "frontageM": 7.613,
+      "depthM": 10.977,
+      "dimensionsLabel": "25' \u00d7 36'",
+      "areaSqFt": 899.5,
+      "areaSqM": 83.57,
+      "drawingPrintedAreaSqFt": 1000.0,
+      "drawingPrintedAreaSqM": 92.9,
+      "facingDirection": "WNW (Road Facing)",
+      "facingCardinal": "West",
+      "roadWidthFt": 19.08,
+      "roadWidthM": 5.81,
+      "developmentStatus": "Vacant Residential Plot",
+      "availabilityStatus": "Contact for details",
+      "price": null,
+      "priceLabel": "Contact for details",
+      "associatedBuilding": null,
+      "associatedBuildingStyle": null,
+      "verificationFlags": [
+        "Drawing prints saleable/gross area (~11.1% loading over net polygon area). Confirm FSI/carpet vs saleable area convention."
+      ]
+    },
+    {
+      "id": "PLOT-06",
+      "plotNumber": 6,
+      "label": "PLOT 06",
+      "side": "east",
+      "isIrregular": false,
+      "polygon": [
+        [
+          29.5558,
+          -72.5867
+        ],
+        [
+          18.7539,
+          -74.5408
+        ],
+        [
+          17.3969,
+          -67.023
+        ],
+        [
+          28.1988,
+          -65.0689
+        ]
+      ],
+      "centroid": [
+        23.4764,
+        -69.8049
+      ],
+      "roadAccessPoint": [
+        18.0754,
+        -70.7819
+      ],
+      "roadEdge": [
+        [
+          18.7539,
+          -74.5408
+        ],
+        [
+          17.3969,
+          -67.023
+        ]
+      ],
+      "frontageFt": 25.06,
+      "rearFt": 25.06,
+      "depthFt": 36.01,
+      "depthLeftFt": 36.01,
+      "depthRightFt": 36.01,
+      "frontageM": 7.639,
+      "depthM": 10.977,
+      "dimensionsLabel": "25' \u00d7 36'",
+      "areaSqFt": 902.6,
+      "areaSqM": 83.86,
+      "drawingPrintedAreaSqFt": 1000.0,
+      "drawingPrintedAreaSqM": 92.9,
+      "facingDirection": "WNW (Road Facing)",
+      "facingCardinal": "West",
+      "roadWidthFt": 19.08,
+      "roadWidthM": 5.81,
+      "developmentStatus": "Conceptual Demo House",
+      "availabilityStatus": "Contact for details",
+      "price": null,
+      "priceLabel": "Contact for details",
+      "associatedBuilding": "house-01",
+      "associatedBuildingStyle": "Modern Single-Storey 2 BHK Bungalow",
+      "verificationFlags": [
+        "Drawing prints saleable/gross area (~11.1% loading over net polygon area). Confirm FSI/carpet vs saleable area convention."
+      ]
+    },
+    {
+      "id": "PLOT-07",
+      "plotNumber": 7,
+      "label": "PLOT 07",
+      "side": "east",
+      "isIrregular": false,
+      "polygon": [
+        [
+          28.1988,
+          -65.0689
+        ],
+        [
+          17.3969,
+          -67.023
+        ],
+        [
+          16.0399,
+          -59.5322
+        ],
+        [
+          26.8417,
+          -57.5781
+        ]
+      ],
+      "centroid": [
+        22.1193,
+        -62.3006
+      ],
+      "roadAccessPoint": [
+        16.7184,
+        -63.2776
+      ],
+      "roadEdge": [
+        [
+          17.3969,
+          -67.023
+        ],
+        [
+          16.0399,
+          -59.5322
+        ]
+      ],
+      "frontageFt": 24.98,
+      "rearFt": 24.98,
+      "depthFt": 36.01,
+      "depthLeftFt": 36.01,
+      "depthRightFt": 36.01,
+      "frontageM": 7.613,
+      "depthM": 10.977,
+      "dimensionsLabel": "25' \u00d7 36'",
+      "areaSqFt": 899.5,
+      "areaSqM": 83.57,
+      "drawingPrintedAreaSqFt": 1000.0,
+      "drawingPrintedAreaSqM": 92.9,
+      "facingDirection": "WNW (Road Facing)",
+      "facingCardinal": "West",
+      "roadWidthFt": 19.08,
+      "roadWidthM": 5.81,
+      "developmentStatus": "Vacant Residential Plot",
+      "availabilityStatus": "Contact for details",
+      "price": null,
+      "priceLabel": "Contact for details",
+      "associatedBuilding": null,
+      "associatedBuildingStyle": null,
+      "verificationFlags": [
+        "Drawing prints saleable/gross area (~11.1% loading over net polygon area). Confirm FSI/carpet vs saleable area convention."
+      ]
+    },
+    {
+      "id": "PLOT-08",
+      "plotNumber": 8,
+      "label": "PLOT 08",
+      "side": "east",
+      "isIrregular": false,
+      "polygon": [
+        [
+          26.8417,
+          -57.5781
+        ],
+        [
+          16.0399,
+          -59.5322
+        ],
+        [
+          14.6829,
+          -52.0415
+        ],
+        [
+          25.4847,
+          -50.0874
+        ]
+      ],
+      "centroid": [
+        20.7623,
+        -54.8098
+      ],
+      "roadAccessPoint": [
+        15.3614,
+        -55.7869
+      ],
+      "roadEdge": [
+        [
+          16.0399,
+          -59.5322
+        ],
+        [
+          14.6829,
+          -52.0415
+        ]
+      ],
+      "frontageFt": 24.98,
+      "rearFt": 24.98,
+      "depthFt": 36.01,
+      "depthLeftFt": 36.01,
+      "depthRightFt": 36.01,
+      "frontageM": 7.613,
+      "depthM": 10.977,
+      "dimensionsLabel": "25' \u00d7 36'",
+      "areaSqFt": 899.5,
+      "areaSqM": 83.57,
+      "drawingPrintedAreaSqFt": 1000.0,
+      "drawingPrintedAreaSqM": 92.9,
+      "facingDirection": "WNW (Road Facing)",
+      "facingCardinal": "West",
+      "roadWidthFt": 19.08,
+      "roadWidthM": 5.81,
+      "developmentStatus": "Vacant Residential Plot",
+      "availabilityStatus": "Contact for details",
+      "price": null,
+      "priceLabel": "Contact for details",
+      "associatedBuilding": null,
+      "associatedBuildingStyle": null,
+      "verificationFlags": [
+        "Drawing prints saleable/gross area (~11.1% loading over net polygon area). Confirm FSI/carpet vs saleable area convention."
+      ]
+    },
+    {
+      "id": "PLOT-09",
+      "plotNumber": 9,
+      "label": "PLOT 09",
+      "side": "east",
+      "isIrregular": false,
+      "polygon": [
+        [
+          25.4847,
+          -50.0874
+        ],
+        [
+          14.6829,
+          -52.0415
+        ],
+        [
+          13.3259,
+          -44.5508
+        ],
+        [
+          24.1277,
+          -42.5967
+        ]
+      ],
+      "centroid": [
+        19.4053,
+        -47.3191
+      ],
+      "roadAccessPoint": [
+        14.0044,
+        -48.2961
+      ],
+      "roadEdge": [
+        [
+          14.6829,
+          -52.0415
+        ],
+        [
+          13.3259,
+          -44.5508
+        ]
+      ],
+      "frontageFt": 24.98,
+      "rearFt": 24.98,
+      "depthFt": 36.01,
+      "depthLeftFt": 36.01,
+      "depthRightFt": 36.01,
+      "frontageM": 7.613,
+      "depthM": 10.977,
+      "dimensionsLabel": "25' \u00d7 36'",
+      "areaSqFt": 899.5,
+      "areaSqM": 83.57,
+      "drawingPrintedAreaSqFt": 1000.0,
+      "drawingPrintedAreaSqM": 92.9,
+      "facingDirection": "WNW (Road Facing)",
+      "facingCardinal": "West",
+      "roadWidthFt": 19.08,
+      "roadWidthM": 5.81,
+      "developmentStatus": "Vacant Residential Plot",
+      "availabilityStatus": "Contact for details",
+      "price": null,
+      "priceLabel": "Contact for details",
+      "associatedBuilding": null,
+      "associatedBuildingStyle": null,
+      "verificationFlags": [
+        "Drawing prints saleable/gross area (~11.1% loading over net polygon area). Confirm FSI/carpet vs saleable area convention."
+      ]
+    },
+    {
+      "id": "PLOT-10",
+      "plotNumber": 10,
+      "label": "PLOT 10",
+      "side": "east",
+      "isIrregular": false,
+      "polygon": [
+        [
+          24.1277,
+          -42.5967
+        ],
+        [
+          13.3259,
+          -44.5508
+        ],
+        [
+          11.9689,
+          -37.0329
+        ],
+        [
+          22.7707,
+          -35.0788
+        ]
+      ],
+      "centroid": [
+        18.0483,
+        -39.8148
+      ],
+      "roadAccessPoint": [
+        12.6474,
+        -40.7918
+      ],
+      "roadEdge": [
+        [
+          13.3259,
+          -44.5508
+        ],
+        [
+          11.9689,
+          -37.0329
+        ]
+      ],
+      "frontageFt": 25.06,
+      "rearFt": 25.06,
+      "depthFt": 36.01,
+      "depthLeftFt": 36.01,
+      "depthRightFt": 36.01,
+      "frontageM": 7.639,
+      "depthM": 10.977,
+      "dimensionsLabel": "25' \u00d7 36'",
+      "areaSqFt": 902.6,
+      "areaSqM": 83.86,
+      "drawingPrintedAreaSqFt": 1000.0,
+      "drawingPrintedAreaSqM": 92.9,
+      "facingDirection": "WNW (Road Facing)",
+      "facingCardinal": "West",
+      "roadWidthFt": 19.08,
+      "roadWidthM": 5.81,
+      "developmentStatus": "Vacant Residential Plot",
+      "availabilityStatus": "Contact for details",
+      "price": null,
+      "priceLabel": "Contact for details",
+      "associatedBuilding": null,
+      "associatedBuildingStyle": null,
+      "verificationFlags": [
+        "Drawing prints saleable/gross area (~11.1% loading over net polygon area). Confirm FSI/carpet vs saleable area convention."
+      ]
+    },
+    {
+      "id": "PLOT-11",
+      "plotNumber": 11,
+      "label": "PLOT 11",
+      "side": "east",
+      "isIrregular": false,
+      "polygon": [
+        [
+          22.7707,
+          -35.0788
+        ],
+        [
+          11.9689,
+          -37.0329
+        ],
+        [
+          10.6119,
+          -29.5422
+        ],
+        [
+          21.4137,
+          -27.5881
+        ]
+      ],
+      "centroid": [
+        16.6913,
+        -32.3105
+      ],
+      "roadAccessPoint": [
+        11.2904,
+        -33.2875
+      ],
+      "roadEdge": [
+        [
+          11.9689,
+          -37.0329
+        ],
+        [
+          10.6119,
+          -29.5422
+        ]
+      ],
+      "frontageFt": 24.98,
+      "rearFt": 24.98,
+      "depthFt": 36.01,
+      "depthLeftFt": 36.01,
+      "depthRightFt": 36.01,
+      "frontageM": 7.613,
+      "depthM": 10.977,
+      "dimensionsLabel": "25' \u00d7 36'",
+      "areaSqFt": 899.5,
+      "areaSqM": 83.57,
+      "drawingPrintedAreaSqFt": 1000.0,
+      "drawingPrintedAreaSqM": 92.9,
+      "facingDirection": "WNW (Road Facing)",
+      "facingCardinal": "West",
+      "roadWidthFt": 19.08,
+      "roadWidthM": 5.81,
+      "developmentStatus": "Vacant Residential Plot",
+      "availabilityStatus": "Contact for details",
+      "price": null,
+      "priceLabel": "Contact for details",
+      "associatedBuilding": null,
+      "associatedBuildingStyle": null,
+      "verificationFlags": [
+        "Drawing prints saleable/gross area (~11.1% loading over net polygon area). Confirm FSI/carpet vs saleable area convention."
+      ]
+    },
+    {
+      "id": "PLOT-12",
+      "plotNumber": 12,
+      "label": "PLOT 12",
+      "side": "east",
+      "isIrregular": false,
+      "polygon": [
+        [
+          21.4137,
+          -27.5881
+        ],
+        [
+          10.6119,
+          -29.5422
+        ],
+        [
+          9.2548,
+          -22.0515
+        ],
+        [
+          20.0567,
+          -20.0974
+        ]
+      ],
+      "centroid": [
+        15.3343,
+        -24.8198
+      ],
+      "roadAccessPoint": [
+        9.9334,
+        -25.7968
+      ],
+      "roadEdge": [
+        [
+          10.6119,
+          -29.5422
+        ],
+        [
+          9.2548,
+          -22.0515
+        ]
+      ],
+      "frontageFt": 24.98,
+      "rearFt": 24.98,
+      "depthFt": 36.01,
+      "depthLeftFt": 36.01,
+      "depthRightFt": 36.01,
+      "frontageM": 7.613,
+      "depthM": 10.977,
+      "dimensionsLabel": "25' \u00d7 36'",
+      "areaSqFt": 899.5,
+      "areaSqM": 83.57,
+      "drawingPrintedAreaSqFt": 1000.0,
+      "drawingPrintedAreaSqM": 92.9,
+      "facingDirection": "WNW (Road Facing)",
+      "facingCardinal": "West",
+      "roadWidthFt": 19.08,
+      "roadWidthM": 5.81,
+      "developmentStatus": "Vacant Residential Plot",
+      "availabilityStatus": "Contact for details",
+      "price": null,
+      "priceLabel": "Contact for details",
+      "associatedBuilding": null,
+      "associatedBuildingStyle": null,
+      "verificationFlags": [
+        "Drawing prints saleable/gross area (~11.1% loading over net polygon area). Confirm FSI/carpet vs saleable area convention."
+      ]
+    },
+    {
+      "id": "PLOT-13",
+      "plotNumber": 13,
+      "label": "PLOT 13",
+      "side": "east",
+      "isIrregular": false,
+      "polygon": [
+        [
+          20.0567,
+          -20.0974
+        ],
+        [
+          9.2548,
+          -22.0515
+        ],
+        [
+          7.8978,
+          -14.5336
+        ],
+        [
+          18.6997,
+          -12.5795
+        ]
+      ],
+      "centroid": [
+        13.9772,
+        -17.3155
+      ],
+      "roadAccessPoint": [
+        8.5763,
+        -18.2925
+      ],
+      "roadEdge": [
+        [
+          9.2548,
+          -22.0515
+        ],
+        [
+          7.8978,
+          -14.5336
+        ]
+      ],
+      "frontageFt": 25.06,
+      "rearFt": 25.06,
+      "depthFt": 36.01,
+      "depthLeftFt": 36.01,
+      "depthRightFt": 36.01,
+      "frontageM": 7.639,
+      "depthM": 10.977,
+      "dimensionsLabel": "25' \u00d7 36'",
+      "areaSqFt": 902.6,
+      "areaSqM": 83.86,
+      "drawingPrintedAreaSqFt": 1000.0,
+      "drawingPrintedAreaSqM": 92.9,
+      "facingDirection": "WNW (Road Facing)",
+      "facingCardinal": "West",
+      "roadWidthFt": 19.08,
+      "roadWidthM": 5.81,
+      "developmentStatus": "Vacant Residential Plot",
+      "availabilityStatus": "Contact for details",
+      "price": null,
+      "priceLabel": "Contact for details",
+      "associatedBuilding": null,
+      "associatedBuildingStyle": null,
+      "verificationFlags": [
+        "Drawing prints saleable/gross area (~11.1% loading over net polygon area). Confirm FSI/carpet vs saleable area convention."
+      ]
+    },
+    {
+      "id": "PLOT-14",
+      "plotNumber": 14,
+      "label": "PLOT 14",
+      "side": "east",
+      "isIrregular": false,
+      "polygon": [
+        [
+          18.6997,
+          -12.5795
+        ],
+        [
+          7.8978,
+          -14.5336
+        ],
+        [
+          6.5408,
+          -7.0429
+        ],
+        [
+          17.3426,
+          -5.0888
+        ]
+      ],
+      "centroid": [
+        12.6202,
+        -9.8112
+      ],
+      "roadAccessPoint": [
+        7.2193,
+        -10.7882
+      ],
+      "roadEdge": [
+        [
+          7.8978,
+          -14.5336
+        ],
+        [
+          6.5408,
+          -7.0429
+        ]
+      ],
+      "frontageFt": 24.98,
+      "rearFt": 24.98,
+      "depthFt": 36.01,
+      "depthLeftFt": 36.01,
+      "depthRightFt": 36.01,
+      "frontageM": 7.613,
+      "depthM": 10.977,
+      "dimensionsLabel": "25' \u00d7 36'",
+      "areaSqFt": 899.5,
+      "areaSqM": 83.57,
+      "drawingPrintedAreaSqFt": 1000.0,
+      "drawingPrintedAreaSqM": 92.9,
+      "facingDirection": "WNW (Road Facing)",
+      "facingCardinal": "West",
+      "roadWidthFt": 19.08,
+      "roadWidthM": 5.81,
+      "developmentStatus": "Vacant Residential Plot",
+      "availabilityStatus": "Contact for details",
+      "price": null,
+      "priceLabel": "Contact for details",
+      "associatedBuilding": null,
+      "associatedBuildingStyle": null,
+      "verificationFlags": [
+        "Drawing prints saleable/gross area (~11.1% loading over net polygon area). Confirm FSI/carpet vs saleable area convention."
+      ]
+    },
+    {
+      "id": "PLOT-15",
+      "plotNumber": 15,
+      "label": "PLOT 15",
+      "side": "east",
+      "isIrregular": false,
+      "polygon": [
+        [
+          17.3426,
+          -5.0888
+        ],
+        [
+          6.5408,
+          -7.0429
+        ],
+        [
+          5.1838,
+          0.4478
+        ],
+        [
+          15.9856,
+          2.4019
+        ]
+      ],
+      "centroid": [
+        11.2632,
+        -2.3205
+      ],
+      "roadAccessPoint": [
+        5.8623,
+        -3.2976
+      ],
+      "roadEdge": [
+        [
+          6.5408,
+          -7.0429
+        ],
+        [
+          5.1838,
+          0.4478
+        ]
+      ],
+      "frontageFt": 24.98,
+      "rearFt": 24.98,
+      "depthFt": 36.01,
+      "depthLeftFt": 36.01,
+      "depthRightFt": 36.01,
+      "frontageM": 7.613,
+      "depthM": 10.977,
+      "dimensionsLabel": "25' \u00d7 36'",
+      "areaSqFt": 899.5,
+      "areaSqM": 83.57,
+      "drawingPrintedAreaSqFt": 1000.0,
+      "drawingPrintedAreaSqM": 92.9,
+      "facingDirection": "WNW (Road Facing)",
+      "facingCardinal": "West",
+      "roadWidthFt": 19.08,
+      "roadWidthM": 5.81,
+      "developmentStatus": "Conceptual Demo House",
+      "availabilityStatus": "Contact for details",
+      "price": null,
+      "priceLabel": "Contact for details",
+      "associatedBuilding": "house-02",
+      "associatedBuildingStyle": "Contemporary Single-Storey Garden Bungalow",
+      "verificationFlags": [
+        "Drawing prints saleable/gross area (~11.1% loading over net polygon area). Confirm FSI/carpet vs saleable area convention."
+      ]
+    },
+    {
+      "id": "PLOT-16",
+      "plotNumber": 16,
+      "label": "PLOT 16",
+      "side": "east",
+      "isIrregular": false,
+      "polygon": [
+        [
+          15.9856,
+          2.4019
+        ],
+        [
+          5.1838,
+          0.4478
+        ],
+        [
+          3.8268,
+          7.9385
+        ],
+        [
+          14.6286,
+          9.8926
+        ]
+      ],
+      "centroid": [
+        9.9062,
+        5.1702
+      ],
+      "roadAccessPoint": [
+        4.5053,
+        4.1932
+      ],
+      "roadEdge": [
+        [
+          5.1838,
+          0.4478
+        ],
+        [
+          3.8268,
+          7.9385
+        ]
+      ],
+      "frontageFt": 24.98,
+      "rearFt": 24.98,
+      "depthFt": 36.01,
+      "depthLeftFt": 36.01,
+      "depthRightFt": 36.01,
+      "frontageM": 7.613,
+      "depthM": 10.977,
+      "dimensionsLabel": "25' \u00d7 36'",
+      "areaSqFt": 899.5,
+      "areaSqM": 83.57,
+      "drawingPrintedAreaSqFt": 1000.0,
+      "drawingPrintedAreaSqM": 92.9,
+      "facingDirection": "WNW (Road Facing)",
+      "facingCardinal": "West",
+      "roadWidthFt": 19.08,
+      "roadWidthM": 5.81,
+      "developmentStatus": "Vacant Residential Plot",
+      "availabilityStatus": "Contact for details",
+      "price": null,
+      "priceLabel": "Contact for details",
+      "associatedBuilding": null,
+      "associatedBuildingStyle": null,
+      "verificationFlags": [
+        "Drawing prints saleable/gross area (~11.1% loading over net polygon area). Confirm FSI/carpet vs saleable area convention."
+      ]
+    },
+    {
+      "id": "PLOT-17",
+      "plotNumber": 17,
+      "label": "PLOT 17",
+      "side": "east",
+      "isIrregular": false,
+      "polygon": [
+        [
+          14.6286,
+          9.8926
+        ],
+        [
+          3.8268,
+          7.9385
+        ],
+        [
+          2.4698,
+          15.4564
+        ],
+        [
+          13.2716,
+          17.4105
+        ]
+      ],
+      "centroid": [
+        8.5492,
+        12.6745
+      ],
+      "roadAccessPoint": [
+        3.1483,
+        11.6974
+      ],
+      "roadEdge": [
+        [
+          3.8268,
+          7.9385
+        ],
+        [
+          2.4698,
+          15.4564
+        ]
+      ],
+      "frontageFt": 25.06,
+      "rearFt": 25.06,
+      "depthFt": 36.01,
+      "depthLeftFt": 36.01,
+      "depthRightFt": 36.01,
+      "frontageM": 7.639,
+      "depthM": 10.977,
+      "dimensionsLabel": "25' \u00d7 36'",
+      "areaSqFt": 902.6,
+      "areaSqM": 83.86,
+      "drawingPrintedAreaSqFt": 1000.0,
+      "drawingPrintedAreaSqM": 92.9,
+      "facingDirection": "WNW (Road Facing)",
+      "facingCardinal": "West",
+      "roadWidthFt": 19.08,
+      "roadWidthM": 5.81,
+      "developmentStatus": "Vacant Residential Plot",
+      "availabilityStatus": "Contact for details",
+      "price": null,
+      "priceLabel": "Contact for details",
+      "associatedBuilding": null,
+      "associatedBuildingStyle": null,
+      "verificationFlags": [
+        "Drawing prints saleable/gross area (~11.1% loading over net polygon area). Confirm FSI/carpet vs saleable area convention."
+      ]
+    },
+    {
+      "id": "PLOT-18",
+      "plotNumber": 18,
+      "label": "PLOT 18",
+      "side": "east",
+      "isIrregular": false,
+      "polygon": [
+        [
+          13.2716,
+          17.4105
+        ],
+        [
+          2.4698,
+          15.4564
+        ],
+        [
+          1.1128,
+          22.9471
+        ],
+        [
+          11.9146,
+          24.9012
+        ]
+      ],
+      "centroid": [
+        7.1922,
+        20.1788
+      ],
+      "roadAccessPoint": [
+        1.7913,
+        19.2018
+      ],
+      "roadEdge": [
+        [
+          2.4698,
+          15.4564
+        ],
+        [
+          1.1128,
+          22.9471
+        ]
+      ],
+      "frontageFt": 24.98,
+      "rearFt": 24.98,
+      "depthFt": 36.01,
+      "depthLeftFt": 36.01,
+      "depthRightFt": 36.01,
+      "frontageM": 7.613,
+      "depthM": 10.977,
+      "dimensionsLabel": "25' \u00d7 36'",
+      "areaSqFt": 899.5,
+      "areaSqM": 83.57,
+      "drawingPrintedAreaSqFt": 1000.0,
+      "drawingPrintedAreaSqM": 92.9,
+      "facingDirection": "WNW (Road Facing)",
+      "facingCardinal": "West",
+      "roadWidthFt": 19.08,
+      "roadWidthM": 5.81,
+      "developmentStatus": "Vacant Residential Plot",
+      "availabilityStatus": "Contact for details",
+      "price": null,
+      "priceLabel": "Contact for details",
+      "associatedBuilding": null,
+      "associatedBuildingStyle": null,
+      "verificationFlags": [
+        "Drawing prints saleable/gross area (~11.1% loading over net polygon area). Confirm FSI/carpet vs saleable area convention."
+      ]
+    },
+    {
+      "id": "PLOT-19",
+      "plotNumber": 19,
+      "label": "PLOT 19",
+      "side": "east",
+      "isIrregular": false,
+      "polygon": [
+        [
+          11.9146,
+          24.9012
+        ],
+        [
+          1.1128,
+          22.9471
+        ],
+        [
+          -0.2443,
+          30.4378
+        ],
+        [
+          10.5576,
+          32.3919
+        ]
+      ],
+      "centroid": [
+        5.8352,
+        27.6695
+      ],
+      "roadAccessPoint": [
+        0.4343,
+        26.6925
+      ],
+      "roadEdge": [
+        [
+          1.1128,
+          22.9471
+        ],
+        [
+          -0.2443,
+          30.4378
+        ]
+      ],
+      "frontageFt": 24.98,
+      "rearFt": 24.98,
+      "depthFt": 36.01,
+      "depthLeftFt": 36.01,
+      "depthRightFt": 36.01,
+      "frontageM": 7.613,
+      "depthM": 10.977,
+      "dimensionsLabel": "25' \u00d7 36'",
+      "areaSqFt": 899.5,
+      "areaSqM": 83.57,
+      "drawingPrintedAreaSqFt": 1000.0,
+      "drawingPrintedAreaSqM": 92.9,
+      "facingDirection": "WNW (Road Facing)",
+      "facingCardinal": "West",
+      "roadWidthFt": 19.08,
+      "roadWidthM": 5.81,
+      "developmentStatus": "Vacant Residential Plot",
+      "availabilityStatus": "Contact for details",
+      "price": null,
+      "priceLabel": "Contact for details",
+      "associatedBuilding": null,
+      "associatedBuildingStyle": null,
+      "verificationFlags": [
+        "Drawing prints saleable/gross area (~11.1% loading over net polygon area). Confirm FSI/carpet vs saleable area convention."
+      ]
+    },
+    {
+      "id": "PLOT-20",
+      "plotNumber": 20,
+      "label": "PLOT 20",
+      "side": "east",
+      "isIrregular": false,
+      "polygon": [
+        [
+          10.5576,
+          32.3919
+        ],
+        [
+          -0.2443,
+          30.4378
+        ],
+        [
+          -1.6013,
+          37.9557
+        ],
+        [
+          9.2006,
+          39.9098
+        ]
+      ],
+      "centroid": [
+        4.4782,
+        35.1738
+      ],
+      "roadAccessPoint": [
+        -0.9228,
+        34.1968
+      ],
+      "roadEdge": [
+        [
+          -0.2443,
+          30.4378
+        ],
+        [
+          -1.6013,
+          37.9557
+        ]
+      ],
+      "frontageFt": 25.06,
+      "rearFt": 25.06,
+      "depthFt": 36.01,
+      "depthLeftFt": 36.01,
+      "depthRightFt": 36.01,
+      "frontageM": 7.639,
+      "depthM": 10.977,
+      "dimensionsLabel": "25' \u00d7 36'",
+      "areaSqFt": 902.6,
+      "areaSqM": 83.86,
+      "drawingPrintedAreaSqFt": 1000.0,
+      "drawingPrintedAreaSqM": 92.9,
+      "facingDirection": "WNW (Road Facing)",
+      "facingCardinal": "West",
+      "roadWidthFt": 19.08,
+      "roadWidthM": 5.81,
+      "developmentStatus": "Vacant Residential Plot",
+      "availabilityStatus": "Contact for details",
+      "price": null,
+      "priceLabel": "Contact for details",
+      "associatedBuilding": null,
+      "associatedBuildingStyle": null,
+      "verificationFlags": [
+        "Drawing prints saleable/gross area (~11.1% loading over net polygon area). Confirm FSI/carpet vs saleable area convention."
+      ]
+    },
+    {
+      "id": "PLOT-21",
+      "plotNumber": 21,
+      "label": "PLOT 21",
+      "side": "east",
+      "isIrregular": false,
+      "polygon": [
+        [
+          9.2006,
+          39.9098
+        ],
+        [
+          -1.6013,
+          37.9557
+        ],
+        [
+          -2.9583,
+          45.4464
+        ],
+        [
+          7.8435,
+          47.4005
+        ]
+      ],
+      "centroid": [
+        3.1211,
+        42.6781
+      ],
+      "roadAccessPoint": [
+        -2.2798,
+        41.701
+      ],
+      "roadEdge": [
+        [
+          -1.6013,
+          37.9557
+        ],
+        [
+          -2.9583,
+          45.4464
+        ]
+      ],
+      "frontageFt": 24.98,
+      "rearFt": 24.98,
+      "depthFt": 36.01,
+      "depthLeftFt": 36.01,
+      "depthRightFt": 36.01,
+      "frontageM": 7.613,
+      "depthM": 10.977,
+      "dimensionsLabel": "25' \u00d7 36'",
+      "areaSqFt": 899.5,
+      "areaSqM": 83.57,
+      "drawingPrintedAreaSqFt": 1000.0,
+      "drawingPrintedAreaSqM": 92.9,
+      "facingDirection": "WNW (Road Facing)",
+      "facingCardinal": "West",
+      "roadWidthFt": 19.08,
+      "roadWidthM": 5.81,
+      "developmentStatus": "Vacant Residential Plot",
+      "availabilityStatus": "Contact for details",
+      "price": null,
+      "priceLabel": "Contact for details",
+      "associatedBuilding": null,
+      "associatedBuildingStyle": null,
+      "verificationFlags": [
+        "Drawing prints saleable/gross area (~11.1% loading over net polygon area). Confirm FSI/carpet vs saleable area convention."
+      ]
+    },
+    {
+      "id": "PLOT-22",
+      "plotNumber": 22,
+      "label": "PLOT 22",
+      "side": "east",
+      "isIrregular": false,
+      "polygon": [
+        [
+          7.8435,
+          47.4005
+        ],
+        [
+          -2.9583,
+          45.4464
+        ],
+        [
+          -4.3153,
+          52.9371
+        ],
+        [
+          6.4865,
+          54.8912
+        ]
+      ],
+      "centroid": [
+        1.7641,
+        50.1688
+      ],
+      "roadAccessPoint": [
+        -3.6368,
+        49.1917
+      ],
+      "roadEdge": [
+        [
+          -2.9583,
+          45.4464
+        ],
+        [
+          -4.3153,
+          52.9371
+        ]
+      ],
+      "frontageFt": 24.98,
+      "rearFt": 24.98,
+      "depthFt": 36.01,
+      "depthLeftFt": 36.01,
+      "depthRightFt": 36.01,
+      "frontageM": 7.613,
+      "depthM": 10.977,
+      "dimensionsLabel": "25' \u00d7 36'",
+      "areaSqFt": 899.5,
+      "areaSqM": 83.57,
+      "drawingPrintedAreaSqFt": 1000.0,
+      "drawingPrintedAreaSqM": 92.9,
+      "facingDirection": "WNW (Road Facing)",
+      "facingCardinal": "West",
+      "roadWidthFt": 19.08,
+      "roadWidthM": 5.81,
+      "developmentStatus": "Vacant Residential Plot",
+      "availabilityStatus": "Contact for details",
+      "price": null,
+      "priceLabel": "Contact for details",
+      "associatedBuilding": null,
+      "associatedBuildingStyle": null,
+      "verificationFlags": [
+        "Drawing prints saleable/gross area (~11.1% loading over net polygon area). Confirm FSI/carpet vs saleable area convention."
+      ]
+    },
+    {
+      "id": "PLOT-23",
+      "plotNumber": 23,
+      "label": "PLOT 23",
+      "side": "east",
+      "isIrregular": false,
+      "polygon": [
+        [
+          6.4865,
+          54.8912
+        ],
+        [
+          -4.3153,
+          52.9371
+        ],
+        [
+          -5.6723,
+          60.4279
+        ],
+        [
+          5.1295,
+          62.382
+        ]
+      ],
+      "centroid": [
+        0.4071,
+        57.6595
+      ],
+      "roadAccessPoint": [
+        -4.9938,
+        56.6825
+      ],
+      "roadEdge": [
+        [
+          -4.3153,
+          52.9371
+        ],
+        [
+          -5.6723,
+          60.4279
+        ]
+      ],
+      "frontageFt": 24.98,
+      "rearFt": 24.98,
+      "depthFt": 36.01,
+      "depthLeftFt": 36.01,
+      "depthRightFt": 36.01,
+      "frontageM": 7.613,
+      "depthM": 10.977,
+      "dimensionsLabel": "25' \u00d7 36'",
+      "areaSqFt": 899.5,
+      "areaSqM": 83.57,
+      "drawingPrintedAreaSqFt": 1000.0,
+      "drawingPrintedAreaSqM": 92.9,
+      "facingDirection": "WNW (Road Facing)",
+      "facingCardinal": "West",
+      "roadWidthFt": 19.08,
+      "roadWidthM": 5.81,
+      "developmentStatus": "Vacant Residential Plot",
+      "availabilityStatus": "Contact for details",
+      "price": null,
+      "priceLabel": "Contact for details",
+      "associatedBuilding": null,
+      "associatedBuildingStyle": null,
+      "verificationFlags": [
+        "Drawing prints saleable/gross area (~11.1% loading over net polygon area). Confirm FSI/carpet vs saleable area convention."
+      ]
+    },
+    {
+      "id": "PLOT-24",
+      "plotNumber": 24,
+      "label": "PLOT 24",
+      "side": "east",
+      "isIrregular": false,
+      "polygon": [
+        [
+          5.1295,
+          62.382
+        ],
+        [
+          -5.6723,
+          60.4279
+        ],
+        [
+          -7.0293,
+          67.9457
+        ],
+        [
+          3.7725,
+          69.8998
+        ]
+      ],
+      "centroid": [
+        -0.9499,
+        65.1638
+      ],
+      "roadAccessPoint": [
+        -6.3508,
+        64.1868
+      ],
+      "roadEdge": [
+        [
+          -5.6723,
+          60.4279
+        ],
+        [
+          -7.0293,
+          67.9457
+        ]
+      ],
+      "frontageFt": 25.06,
+      "rearFt": 25.06,
+      "depthFt": 36.01,
+      "depthLeftFt": 36.01,
+      "depthRightFt": 36.01,
+      "frontageM": 7.639,
+      "depthM": 10.977,
+      "dimensionsLabel": "25' \u00d7 36'",
+      "areaSqFt": 902.6,
+      "areaSqM": 83.86,
+      "drawingPrintedAreaSqFt": 1000.0,
+      "drawingPrintedAreaSqM": 92.9,
+      "facingDirection": "WNW (Road Facing)",
+      "facingCardinal": "West",
+      "roadWidthFt": 19.08,
+      "roadWidthM": 5.81,
+      "developmentStatus": "Conceptual Demo House",
+      "availabilityStatus": "Contact for details",
+      "price": null,
+      "priceLabel": "Contact for details",
+      "associatedBuilding": "house-03",
+      "associatedBuildingStyle": "G+1 Modern Residential Home",
+      "verificationFlags": [
+        "Drawing prints saleable/gross area (~11.1% loading over net polygon area). Confirm FSI/carpet vs saleable area convention."
+      ]
+    },
+    {
+      "id": "PLOT-25",
+      "plotNumber": 25,
+      "label": "PLOT 25",
+      "side": "east",
+      "isIrregular": false,
+      "polygon": [
+        [
+          3.7725,
+          69.8998
+        ],
+        [
+          -7.0293,
+          67.9457
+        ],
+        [
+          -8.3864,
+          75.4364
+        ],
+        [
+          2.4155,
+          77.3905
+        ]
+      ],
+      "centroid": [
+        -2.3069,
+        72.6681
+      ],
+      "roadAccessPoint": [
+        -7.7079,
+        71.6911
+      ],
+      "roadEdge": [
+        [
+          -7.0293,
+          67.9457
+        ],
+        [
+          -8.3864,
+          75.4364
+        ]
+      ],
+      "frontageFt": 24.98,
+      "rearFt": 24.98,
+      "depthFt": 36.01,
+      "depthLeftFt": 36.01,
+      "depthRightFt": 36.01,
+      "frontageM": 7.613,
+      "depthM": 10.977,
+      "dimensionsLabel": "25' \u00d7 36'",
+      "areaSqFt": 899.5,
+      "areaSqM": 83.57,
+      "drawingPrintedAreaSqFt": 1000.0,
+      "drawingPrintedAreaSqM": 92.9,
+      "facingDirection": "WNW (Road Facing)",
+      "facingCardinal": "West",
+      "roadWidthFt": 19.08,
+      "roadWidthM": 5.81,
+      "developmentStatus": "Vacant Residential Plot",
+      "availabilityStatus": "Contact for details",
+      "price": null,
+      "priceLabel": "Contact for details",
+      "associatedBuilding": null,
+      "associatedBuildingStyle": null,
+      "verificationFlags": [
+        "Drawing prints saleable/gross area (~11.1% loading over net polygon area). Confirm FSI/carpet vs saleable area convention."
+      ]
+    },
+    {
+      "id": "PLOT-26",
+      "plotNumber": 26,
+      "label": "PLOT 26",
+      "side": "east",
+      "isIrregular": false,
+      "polygon": [
+        [
+          2.4155,
+          77.3905
+        ],
+        [
+          -8.3864,
+          75.4364
+        ],
+        [
+          -9.7434,
+          82.9272
+        ],
+        [
+          1.0585,
+          84.8813
+        ]
+      ],
+      "centroid": [
+        -3.6639,
+        80.1589
+      ],
+      "roadAccessPoint": [
+        -9.0649,
+        79.1818
+      ],
+      "roadEdge": [
+        [
+          -8.3864,
+          75.4364
+        ],
+        [
+          -9.7434,
+          82.9272
+        ]
+      ],
+      "frontageFt": 24.98,
+      "rearFt": 24.98,
+      "depthFt": 36.01,
+      "depthLeftFt": 36.01,
+      "depthRightFt": 36.01,
+      "frontageM": 7.613,
+      "depthM": 10.977,
+      "dimensionsLabel": "25' \u00d7 36'",
+      "areaSqFt": 899.5,
+      "areaSqM": 83.57,
+      "drawingPrintedAreaSqFt": 1000.0,
+      "drawingPrintedAreaSqM": 92.9,
+      "facingDirection": "WNW (Road Facing)",
+      "facingCardinal": "West",
+      "roadWidthFt": 19.08,
+      "roadWidthM": 5.81,
+      "developmentStatus": "Vacant Residential Plot",
+      "availabilityStatus": "Contact for details",
+      "price": null,
+      "priceLabel": "Contact for details",
+      "associatedBuilding": null,
+      "associatedBuildingStyle": null,
+      "verificationFlags": [
+        "Drawing prints saleable/gross area (~11.1% loading over net polygon area). Confirm FSI/carpet vs saleable area convention."
+      ]
+    },
+    {
+      "id": "PLOT-27",
+      "plotNumber": 27,
+      "label": "PLOT 27",
+      "side": "east",
+      "isIrregular": false,
+      "polygon": [
+        [
+          1.0585,
+          84.8813
+        ],
+        [
+          -9.7434,
+          82.9272
+        ],
+        [
+          -11.1004,
+          90.445
+        ],
+        [
+          -0.2985,
+          92.3991
+        ]
+      ],
+      "centroid": [
+        -5.021,
+        87.6632
+      ],
+      "roadAccessPoint": [
+        -10.4219,
+        86.6861
+      ],
+      "roadEdge": [
+        [
+          -9.7434,
+          82.9272
+        ],
+        [
+          -11.1004,
+          90.445
+        ]
+      ],
+      "frontageFt": 25.06,
+      "rearFt": 25.06,
+      "depthFt": 36.01,
+      "depthLeftFt": 36.01,
+      "depthRightFt": 36.01,
+      "frontageM": 7.639,
+      "depthM": 10.977,
+      "dimensionsLabel": "25' \u00d7 36'",
+      "areaSqFt": 902.6,
+      "areaSqM": 83.86,
+      "drawingPrintedAreaSqFt": 1000.0,
+      "drawingPrintedAreaSqM": 92.9,
+      "facingDirection": "WNW (Road Facing)",
+      "facingCardinal": "West",
+      "roadWidthFt": 19.08,
+      "roadWidthM": 5.81,
+      "developmentStatus": "Vacant Residential Plot",
+      "availabilityStatus": "Contact for details",
+      "price": null,
+      "priceLabel": "Contact for details",
+      "associatedBuilding": null,
+      "associatedBuildingStyle": null,
+      "verificationFlags": [
+        "Drawing prints saleable/gross area (~11.1% loading over net polygon area). Confirm FSI/carpet vs saleable area convention."
+      ]
+    },
+    {
+      "id": "PLOT-28",
+      "plotNumber": 28,
+      "label": "PLOT 28",
+      "side": "east",
+      "isIrregular": false,
+      "polygon": [
+        [
+          -0.2985,
+          92.3991
+        ],
+        [
+          -11.1004,
+          90.445
+        ],
+        [
+          -12.4574,
+          97.9357
+        ],
+        [
+          -1.6556,
+          99.8898
+        ]
+      ],
+      "centroid": [
+        -6.378,
+        95.1674
+      ],
+      "roadAccessPoint": [
+        -11.7789,
+        94.1903
+      ],
+      "roadEdge": [
+        [
+          -11.1004,
+          90.445
+        ],
+        [
+          -12.4574,
+          97.9357
+        ]
+      ],
+      "frontageFt": 24.98,
+      "rearFt": 24.98,
+      "depthFt": 36.01,
+      "depthLeftFt": 36.01,
+      "depthRightFt": 36.01,
+      "frontageM": 7.613,
+      "depthM": 10.977,
+      "dimensionsLabel": "25' \u00d7 36'",
+      "areaSqFt": 899.5,
+      "areaSqM": 83.57,
+      "drawingPrintedAreaSqFt": 1000.0,
+      "drawingPrintedAreaSqM": 92.9,
+      "facingDirection": "WNW (Road Facing)",
+      "facingCardinal": "West",
+      "roadWidthFt": 19.08,
+      "roadWidthM": 5.81,
+      "developmentStatus": "Vacant Residential Plot",
+      "availabilityStatus": "Contact for details",
+      "price": null,
+      "priceLabel": "Contact for details",
+      "associatedBuilding": null,
+      "associatedBuildingStyle": null,
+      "verificationFlags": [
+        "Drawing prints saleable/gross area (~11.1% loading over net polygon area). Confirm FSI/carpet vs saleable area convention."
+      ]
+    },
+    {
+      "id": "PLOT-29",
+      "plotNumber": 29,
+      "label": "PLOT 29",
+      "side": "east",
+      "isIrregular": false,
+      "polygon": [
+        [
+          -1.6556,
+          99.8898
+        ],
+        [
+          -12.4574,
+          97.9357
+        ],
+        [
+          -13.8144,
+          105.4265
+        ],
+        [
+          -3.0126,
+          107.3806
+        ]
+      ],
+      "centroid": [
+        -7.735,
+        102.6582
+      ],
+      "roadAccessPoint": [
+        -13.1359,
+        101.6811
+      ],
+      "roadEdge": [
+        [
+          -12.4574,
+          97.9357
+        ],
+        [
+          -13.8144,
+          105.4265
+        ]
+      ],
+      "frontageFt": 24.98,
+      "rearFt": 24.98,
+      "depthFt": 36.01,
+      "depthLeftFt": 36.01,
+      "depthRightFt": 36.01,
+      "frontageM": 7.613,
+      "depthM": 10.977,
+      "dimensionsLabel": "25' \u00d7 36'",
+      "areaSqFt": 899.5,
+      "areaSqM": 83.57,
+      "drawingPrintedAreaSqFt": 1000.0,
+      "drawingPrintedAreaSqM": 92.9,
+      "facingDirection": "WNW (Road Facing)",
+      "facingCardinal": "West",
+      "roadWidthFt": 19.08,
+      "roadWidthM": 5.81,
+      "developmentStatus": "Vacant Residential Plot",
+      "availabilityStatus": "Contact for details",
+      "price": null,
+      "priceLabel": "Contact for details",
+      "associatedBuilding": null,
+      "associatedBuildingStyle": null,
+      "verificationFlags": [
+        "Drawing prints saleable/gross area (~11.1% loading over net polygon area). Confirm FSI/carpet vs saleable area convention."
+      ]
+    },
+    {
+      "id": "PLOT-30",
+      "plotNumber": 30,
+      "label": "PLOT 30",
+      "side": "east",
+      "isIrregular": false,
+      "polygon": [
+        [
+          -3.0126,
+          107.3806
+        ],
+        [
+          -13.8144,
+          105.4265
+        ],
+        [
+          -15.1714,
+          112.9172
+        ],
+        [
+          -4.3967,
+          114.8984
+        ]
+      ],
+      "centroid": [
+        -9.0988,
+        110.1557
+      ],
+      "roadAccessPoint": [
+        -14.4929,
+        109.1719
+      ],
+      "roadEdge": [
+        [
+          -13.8144,
+          105.4265
+        ],
+        [
+          -15.1714,
+          112.9172
+        ]
+      ],
+      "frontageFt": 24.98,
+      "rearFt": 25.08,
+      "depthFt": 35.98,
+      "depthLeftFt": 35.94,
+      "depthRightFt": 36.01,
+      "frontageM": 7.613,
+      "depthM": 10.966,
+      "dimensionsLabel": "25' \u00d7 36'",
+      "areaSqFt": 900.5,
+      "areaSqM": 83.66,
+      "drawingPrintedAreaSqFt": 1000.0,
+      "drawingPrintedAreaSqM": 92.9,
+      "facingDirection": "WNW (Road Facing)",
+      "facingCardinal": "West",
+      "roadWidthFt": 19.08,
+      "roadWidthM": 5.81,
+      "developmentStatus": "Vacant Residential Plot",
+      "availabilityStatus": "Contact for details",
+      "price": null,
+      "priceLabel": "Contact for details",
+      "associatedBuilding": null,
+      "associatedBuildingStyle": null,
+      "verificationFlags": [
+        "Drawing prints saleable/gross area (~11.1% loading over net polygon area). Confirm FSI/carpet vs saleable area convention."
+      ]
+    },
+    {
+      "id": "PLOT-31",
+      "plotNumber": 31,
+      "label": "PLOT 31",
+      "side": "east",
+      "isIrregular": true,
+      "polygon": [
+        [
+          -4.3967,
+          114.8984
+        ],
+        [
+          -15.1714,
+          112.9172
+        ],
+        [
+          -16.6641,
+          121.1678
+        ],
+        [
+          -5.618,
+          121.6564
+        ]
+      ],
+      "centroid": [
+        -10.4626,
+        117.6599
+      ],
+      "roadAccessPoint": [
+        -15.9178,
+        117.0425
+      ],
+      "roadEdge": [
+        [
+          -15.1714,
+          112.9172
+        ],
+        [
+          -16.6641,
+          121.1678
+        ]
+      ],
+      "frontageFt": 27.51,
+      "rearFt": 22.53,
+      "depthFt": 36.11,
+      "depthLeftFt": 36.28,
+      "depthRightFt": 35.94,
+      "frontageM": 8.385,
+      "depthM": 11.006,
+      "dimensionsLabel": "27'-6\" \u00d7 36'-1\"",
+      "areaSqFt": 899.3,
+      "areaSqM": 83.55,
+      "drawingPrintedAreaSqFt": 1000.0,
+      "drawingPrintedAreaSqM": 92.9,
+      "facingDirection": "WNW (Road Facing)",
+      "facingCardinal": "West",
+      "roadWidthFt": 19.08,
+      "roadWidthM": 5.81,
+      "developmentStatus": "Vacant Residential Plot",
+      "availabilityStatus": "Contact for details",
+      "price": null,
+      "priceLabel": "Contact for details",
+      "associatedBuilding": null,
+      "associatedBuildingStyle": null,
+      "verificationFlags": [
+        "Irregular corner/boundary plot \u2014 verify all 4 boundary lengths against stamped AutoCAD DWG.",
+        "Drawing prints saleable/gross area (~11.1% loading over net polygon area). Confirm FSI/carpet vs saleable area convention."
+      ]
+    },
+    {
+      "id": "PLOT-32",
+      "plotNumber": 32,
+      "label": "PLOT 32",
+      "side": "west",
+      "isIrregular": true,
+      "polygon": [
+        [
+          -21.0609,
+          112.8086
+        ],
+        [
+          -34.5496,
+          110.366
+        ],
+        [
+          -36.368,
+          120.2722
+        ],
+        [
+          -22.5264,
+          120.8964
+        ]
+      ],
+      "centroid": [
+        -28.6262,
+        116.0858
+      ],
+      "roadAccessPoint": [
+        -21.7936,
+        116.8525
+      ],
+      "roadEdge": [
+        [
+          -22.5264,
+          120.8964
+        ],
+        [
+          -21.0609,
+          112.8086
+        ]
+      ],
+      "frontageFt": 26.97,
+      "rearFt": 33.04,
+      "depthFt": 45.22,
+      "depthLeftFt": 44.97,
+      "depthRightFt": 45.46,
+      "frontageM": 8.22,
+      "depthM": 13.782,
+      "dimensionsLabel": "27' \u00d7 45'-3\"",
+      "areaSqFt": 1350.5,
+      "areaSqM": 125.46,
+      "drawingPrintedAreaSqFt": 1500.0,
+      "drawingPrintedAreaSqM": 139.35,
+      "facingDirection": "ESE (Road Facing)",
+      "facingCardinal": "East",
+      "roadWidthFt": 19.08,
+      "roadWidthM": 5.81,
+      "developmentStatus": "Vacant Residential Plot",
+      "availabilityStatus": "Contact for details",
+      "price": null,
+      "priceLabel": "Contact for details",
+      "associatedBuilding": null,
+      "associatedBuildingStyle": null,
+      "verificationFlags": [
+        "Irregular corner/boundary plot \u2014 verify all 4 boundary lengths against stamped AutoCAD DWG.",
+        "Drawing prints saleable/gross area (~11.1% loading over net polygon area). Confirm FSI/carpet vs saleable area convention."
+      ]
+    },
+    {
+      "id": "PLOT-33",
+      "plotNumber": 33,
+      "label": "PLOT 33",
+      "side": "west",
+      "isIrregular": false,
+      "polygon": [
+        [
+          -19.4324,
+          103.8252
+        ],
+        [
+          -32.9212,
+          101.3826
+        ],
+        [
+          -34.5496,
+          110.366
+        ],
+        [
+          -21.0609,
+          112.8086
+        ]
+      ],
+      "centroid": [
+        -26.991,
+        107.0956
+      ],
+      "roadAccessPoint": [
+        -20.2467,
+        108.3169
+      ],
+      "roadEdge": [
+        [
+          -21.0609,
+          112.8086
+        ],
+        [
+          -19.4324,
+          103.8252
+        ]
+      ],
+      "frontageFt": 29.95,
+      "rearFt": 29.95,
+      "depthFt": 44.97,
+      "depthLeftFt": 44.97,
+      "depthRightFt": 44.97,
+      "frontageM": 9.13,
+      "depthM": 13.708,
+      "dimensionsLabel": "30' \u00d7 45'",
+      "areaSqFt": 1347.1,
+      "areaSqM": 125.15,
+      "drawingPrintedAreaSqFt": 1500.0,
+      "drawingPrintedAreaSqM": 139.35,
+      "facingDirection": "ESE (Road Facing)",
+      "facingCardinal": "East",
+      "roadWidthFt": 19.08,
+      "roadWidthM": 5.81,
+      "developmentStatus": "Vacant Residential Plot",
+      "availabilityStatus": "Contact for details",
+      "price": null,
+      "priceLabel": "Contact for details",
+      "associatedBuilding": null,
+      "associatedBuildingStyle": null,
+      "verificationFlags": [
+        "Drawing prints saleable/gross area (~11.1% loading over net polygon area). Confirm FSI/carpet vs saleable area convention."
+      ]
+    },
+    {
+      "id": "PLOT-34",
+      "plotNumber": 34,
+      "label": "PLOT 34",
+      "side": "west",
+      "isIrregular": false,
+      "polygon": [
+        [
+          -17.804,
+          94.8146
+        ],
+        [
+          -31.2928,
+          92.372
+        ],
+        [
+          -32.9212,
+          101.3826
+        ],
+        [
+          -19.4324,
+          103.8252
+        ]
+      ],
+      "centroid": [
+        -25.3626,
+        98.0986
+      ],
+      "roadAccessPoint": [
+        -18.6182,
+        99.3199
+      ],
+      "roadEdge": [
+        [
+          -19.4324,
+          103.8252
+        ],
+        [
+          -17.804,
+          94.8146
+        ]
+      ],
+      "frontageFt": 30.04,
+      "rearFt": 30.04,
+      "depthFt": 44.97,
+      "depthLeftFt": 44.97,
+      "depthRightFt": 44.97,
+      "frontageM": 9.157,
+      "depthM": 13.708,
+      "dimensionsLabel": "30' \u00d7 45'",
+      "areaSqFt": 1351.1,
+      "areaSqM": 125.52,
+      "drawingPrintedAreaSqFt": 1500.0,
+      "drawingPrintedAreaSqM": 139.35,
+      "facingDirection": "ESE (Road Facing)",
+      "facingCardinal": "East",
+      "roadWidthFt": 19.08,
+      "roadWidthM": 5.81,
+      "developmentStatus": "Vacant Residential Plot",
+      "availabilityStatus": "Contact for details",
+      "price": null,
+      "priceLabel": "Contact for details",
+      "associatedBuilding": null,
+      "associatedBuildingStyle": null,
+      "verificationFlags": [
+        "Drawing prints saleable/gross area (~11.1% loading over net polygon area). Confirm FSI/carpet vs saleable area convention."
+      ]
+    },
+    {
+      "id": "PLOT-35",
+      "plotNumber": 35,
+      "label": "PLOT 35",
+      "side": "west",
+      "isIrregular": false,
+      "polygon": [
+        [
+          -16.1756,
+          85.804
+        ],
+        [
+          -29.6643,
+          83.3614
+        ],
+        [
+          -31.2928,
+          92.372
+        ],
+        [
+          -17.804,
+          94.8146
+        ]
+      ],
+      "centroid": [
+        -23.7342,
+        89.088
+      ],
+      "roadAccessPoint": [
+        -16.9898,
+        90.3093
+      ],
+      "roadEdge": [
+        [
+          -17.804,
+          94.8146
+        ],
+        [
+          -16.1756,
+          85.804
+        ]
+      ],
+      "frontageFt": 30.04,
+      "rearFt": 30.04,
+      "depthFt": 44.97,
+      "depthLeftFt": 44.97,
+      "depthRightFt": 44.97,
+      "frontageM": 9.157,
+      "depthM": 13.708,
+      "dimensionsLabel": "30' \u00d7 45'",
+      "areaSqFt": 1351.1,
+      "areaSqM": 125.52,
+      "drawingPrintedAreaSqFt": 1500.0,
+      "drawingPrintedAreaSqM": 139.35,
+      "facingDirection": "ESE (Road Facing)",
+      "facingCardinal": "East",
+      "roadWidthFt": 19.08,
+      "roadWidthM": 5.81,
+      "developmentStatus": "Vacant Residential Plot",
+      "availabilityStatus": "Contact for details",
+      "price": null,
+      "priceLabel": "Contact for details",
+      "associatedBuilding": null,
+      "associatedBuildingStyle": null,
+      "verificationFlags": [
+        "Drawing prints saleable/gross area (~11.1% loading over net polygon area). Confirm FSI/carpet vs saleable area convention."
+      ]
+    },
+    {
+      "id": "PLOT-36",
+      "plotNumber": 36,
+      "label": "PLOT 36",
+      "side": "west",
+      "isIrregular": false,
+      "polygon": [
+        [
+          -14.5472,
+          76.8206
+        ],
+        [
+          -28.0359,
+          74.378
+        ],
+        [
+          -29.6643,
+          83.3614
+        ],
+        [
+          -16.1756,
+          85.804
+        ]
+      ],
+      "centroid": [
+        -22.1058,
+        80.091
+      ],
+      "roadAccessPoint": [
+        -15.3614,
+        81.3123
+      ],
+      "roadEdge": [
+        [
+          -16.1756,
+          85.804
+        ],
+        [
+          -14.5472,
+          76.8206
+        ]
+      ],
+      "frontageFt": 29.95,
+      "rearFt": 29.95,
+      "depthFt": 44.97,
+      "depthLeftFt": 44.97,
+      "depthRightFt": 44.97,
+      "frontageM": 9.13,
+      "depthM": 13.708,
+      "dimensionsLabel": "30' \u00d7 45'",
+      "areaSqFt": 1347.1,
+      "areaSqM": 125.15,
+      "drawingPrintedAreaSqFt": 1500.0,
+      "drawingPrintedAreaSqM": 139.35,
+      "facingDirection": "ESE (Road Facing)",
+      "facingCardinal": "East",
+      "roadWidthFt": 19.08,
+      "roadWidthM": 5.81,
+      "developmentStatus": "Vacant Residential Plot",
+      "availabilityStatus": "Contact for details",
+      "price": null,
+      "priceLabel": "Contact for details",
+      "associatedBuilding": null,
+      "associatedBuildingStyle": null,
+      "verificationFlags": [
+        "Drawing prints saleable/gross area (~11.1% loading over net polygon area). Confirm FSI/carpet vs saleable area convention."
+      ]
+    },
+    {
+      "id": "PLOT-37",
+      "plotNumber": 37,
+      "label": "PLOT 37",
+      "side": "west",
+      "isIrregular": false,
+      "polygon": [
+        [
+          -12.9188,
+          67.81
+        ],
+        [
+          -26.4075,
+          65.3674
+        ],
+        [
+          -28.0359,
+          74.378
+        ],
+        [
+          -14.5472,
+          76.8206
+        ]
+      ],
+      "centroid": [
+        -20.4774,
+        71.094
+      ],
+      "roadAccessPoint": [
+        -13.733,
+        72.3153
+      ],
+      "roadEdge": [
+        [
+          -14.5472,
+          76.8206
+        ],
+        [
+          -12.9188,
+          67.81
+        ]
+      ],
+      "frontageFt": 30.04,
+      "rearFt": 30.04,
+      "depthFt": 44.97,
+      "depthLeftFt": 44.97,
+      "depthRightFt": 44.97,
+      "frontageM": 9.157,
+      "depthM": 13.708,
+      "dimensionsLabel": "30' \u00d7 45'",
+      "areaSqFt": 1351.1,
+      "areaSqM": 125.52,
+      "drawingPrintedAreaSqFt": 1500.0,
+      "drawingPrintedAreaSqM": 139.35,
+      "facingDirection": "ESE (Road Facing)",
+      "facingCardinal": "East",
+      "roadWidthFt": 19.08,
+      "roadWidthM": 5.81,
+      "developmentStatus": "Conceptual Demo House",
+      "availabilityStatus": "Contact for details",
+      "price": null,
+      "priceLabel": "Contact for details",
+      "associatedBuilding": "house-04",
+      "associatedBuildingStyle": "G+1 Duplex with Glass Balcony & Covered Parking",
+      "verificationFlags": [
+        "Drawing prints saleable/gross area (~11.1% loading over net polygon area). Confirm FSI/carpet vs saleable area convention."
+      ]
+    },
+    {
+      "id": "PLOT-38",
+      "plotNumber": 38,
+      "label": "PLOT 38",
+      "side": "west",
+      "isIrregular": false,
+      "polygon": [
+        [
+          -11.2904,
+          58.8266
+        ],
+        [
+          -24.7791,
+          56.384
+        ],
+        [
+          -26.4075,
+          65.3674
+        ],
+        [
+          -12.9188,
+          67.81
+        ]
+      ],
+      "centroid": [
+        -18.8489,
+        62.097
+      ],
+      "roadAccessPoint": [
+        -12.1046,
+        63.3183
+      ],
+      "roadEdge": [
+        [
+          -12.9188,
+          67.81
+        ],
+        [
+          -11.2904,
+          58.8266
+        ]
+      ],
+      "frontageFt": 29.95,
+      "rearFt": 29.95,
+      "depthFt": 44.97,
+      "depthLeftFt": 44.97,
+      "depthRightFt": 44.97,
+      "frontageM": 9.13,
+      "depthM": 13.708,
+      "dimensionsLabel": "30' \u00d7 45'",
+      "areaSqFt": 1347.1,
+      "areaSqM": 125.15,
+      "drawingPrintedAreaSqFt": 1500.0,
+      "drawingPrintedAreaSqM": 139.35,
+      "facingDirection": "ESE (Road Facing)",
+      "facingCardinal": "East",
+      "roadWidthFt": 19.08,
+      "roadWidthM": 5.81,
+      "developmentStatus": "Vacant Residential Plot",
+      "availabilityStatus": "Contact for details",
+      "price": null,
+      "priceLabel": "Contact for details",
+      "associatedBuilding": null,
+      "associatedBuildingStyle": null,
+      "verificationFlags": [
+        "Drawing prints saleable/gross area (~11.1% loading over net polygon area). Confirm FSI/carpet vs saleable area convention."
+      ]
+    },
+    {
+      "id": "PLOT-39",
+      "plotNumber": 39,
+      "label": "PLOT 39",
+      "side": "west",
+      "isIrregular": false,
+      "polygon": [
+        [
+          -9.6619,
+          49.816
+        ],
+        [
+          -23.1507,
+          47.3734
+        ],
+        [
+          -24.7791,
+          56.384
+        ],
+        [
+          -11.2904,
+          58.8266
+        ]
+      ],
+      "centroid": [
+        -17.2205,
+        53.1
+      ],
+      "roadAccessPoint": [
+        -10.4762,
+        54.3213
+      ],
+      "roadEdge": [
+        [
+          -11.2904,
+          58.8266
+        ],
+        [
+          -9.6619,
+          49.816
+        ]
+      ],
+      "frontageFt": 30.04,
+      "rearFt": 30.04,
+      "depthFt": 44.97,
+      "depthLeftFt": 44.97,
+      "depthRightFt": 44.97,
+      "frontageM": 9.157,
+      "depthM": 13.708,
+      "dimensionsLabel": "30' \u00d7 45'",
+      "areaSqFt": 1351.1,
+      "areaSqM": 125.52,
+      "drawingPrintedAreaSqFt": 1500.0,
+      "drawingPrintedAreaSqM": 139.35,
+      "facingDirection": "ESE (Road Facing)",
+      "facingCardinal": "East",
+      "roadWidthFt": 19.08,
+      "roadWidthM": 5.81,
+      "developmentStatus": "Vacant Residential Plot",
+      "availabilityStatus": "Contact for details",
+      "price": null,
+      "priceLabel": "Contact for details",
+      "associatedBuilding": null,
+      "associatedBuildingStyle": null,
+      "verificationFlags": [
+        "Drawing prints saleable/gross area (~11.1% loading over net polygon area). Confirm FSI/carpet vs saleable area convention."
+      ]
+    },
+    {
+      "id": "PLOT-40",
+      "plotNumber": 40,
+      "label": "PLOT 40",
+      "side": "west",
+      "isIrregular": false,
+      "polygon": [
+        [
+          -8.0335,
+          40.8326
+        ],
+        [
+          -21.5223,
+          38.3899
+        ],
+        [
+          -23.1507,
+          47.3734
+        ],
+        [
+          -9.6619,
+          49.816
+        ]
+      ],
+      "centroid": [
+        -15.5921,
+        44.103
+      ],
+      "roadAccessPoint": [
+        -8.8477,
+        45.3243
+      ],
+      "roadEdge": [
+        [
+          -9.6619,
+          49.816
+        ],
+        [
+          -8.0335,
+          40.8326
+        ]
+      ],
+      "frontageFt": 29.95,
+      "rearFt": 29.95,
+      "depthFt": 44.97,
+      "depthLeftFt": 44.97,
+      "depthRightFt": 44.97,
+      "frontageM": 9.13,
+      "depthM": 13.708,
+      "dimensionsLabel": "30' \u00d7 45'",
+      "areaSqFt": 1347.1,
+      "areaSqM": 125.15,
+      "drawingPrintedAreaSqFt": 1500.0,
+      "drawingPrintedAreaSqM": 139.35,
+      "facingDirection": "ESE (Road Facing)",
+      "facingCardinal": "East",
+      "roadWidthFt": 19.08,
+      "roadWidthM": 5.81,
+      "developmentStatus": "Vacant Residential Plot",
+      "availabilityStatus": "Contact for details",
+      "price": null,
+      "priceLabel": "Contact for details",
+      "associatedBuilding": null,
+      "associatedBuildingStyle": null,
+      "verificationFlags": [
+        "Drawing prints saleable/gross area (~11.1% loading over net polygon area). Confirm FSI/carpet vs saleable area convention."
+      ]
+    },
+    {
+      "id": "PLOT-41",
+      "plotNumber": 41,
+      "label": "PLOT 41",
+      "side": "west",
+      "isIrregular": false,
+      "polygon": [
+        [
+          -6.4051,
+          31.822
+        ],
+        [
+          -19.8938,
+          29.3794
+        ],
+        [
+          -21.5223,
+          38.3899
+        ],
+        [
+          -8.0335,
+          40.8326
+        ]
+      ],
+      "centroid": [
+        -13.9637,
+        35.106
+      ],
+      "roadAccessPoint": [
+        -7.2193,
+        36.3273
+      ],
+      "roadEdge": [
+        [
+          -8.0335,
+          40.8326
+        ],
+        [
+          -6.4051,
+          31.822
+        ]
+      ],
+      "frontageFt": 30.04,
+      "rearFt": 30.04,
+      "depthFt": 44.97,
+      "depthLeftFt": 44.97,
+      "depthRightFt": 44.97,
+      "frontageM": 9.157,
+      "depthM": 13.708,
+      "dimensionsLabel": "30' \u00d7 45'",
+      "areaSqFt": 1351.1,
+      "areaSqM": 125.52,
+      "drawingPrintedAreaSqFt": 1500.0,
+      "drawingPrintedAreaSqM": 139.35,
+      "facingDirection": "ESE (Road Facing)",
+      "facingCardinal": "East",
+      "roadWidthFt": 19.08,
+      "roadWidthM": 5.81,
+      "developmentStatus": "Vacant Residential Plot",
+      "availabilityStatus": "Contact for details",
+      "price": null,
+      "priceLabel": "Contact for details",
+      "associatedBuilding": null,
+      "associatedBuildingStyle": null,
+      "verificationFlags": [
+        "Drawing prints saleable/gross area (~11.1% loading over net polygon area). Confirm FSI/carpet vs saleable area convention."
+      ]
+    },
+    {
+      "id": "PLOT-42",
+      "plotNumber": 42,
+      "label": "PLOT 42",
+      "side": "west",
+      "isIrregular": false,
+      "polygon": [
+        [
+          -4.7767,
+          22.8386
+        ],
+        [
+          -18.2654,
+          20.3959
+        ],
+        [
+          -19.8938,
+          29.3794
+        ],
+        [
+          -6.4051,
+          31.822
+        ]
+      ],
+      "centroid": [
+        -12.3353,
+        26.109
+      ],
+      "roadAccessPoint": [
+        -5.5909,
+        27.3303
+      ],
+      "roadEdge": [
+        [
+          -6.4051,
+          31.822
+        ],
+        [
+          -4.7767,
+          22.8386
+        ]
+      ],
+      "frontageFt": 29.95,
+      "rearFt": 29.95,
+      "depthFt": 44.97,
+      "depthLeftFt": 44.97,
+      "depthRightFt": 44.97,
+      "frontageM": 9.13,
+      "depthM": 13.708,
+      "dimensionsLabel": "30' \u00d7 45'",
+      "areaSqFt": 1347.1,
+      "areaSqM": 125.15,
+      "drawingPrintedAreaSqFt": 1500.0,
+      "drawingPrintedAreaSqM": 139.35,
+      "facingDirection": "ESE (Road Facing)",
+      "facingCardinal": "East",
+      "roadWidthFt": 19.08,
+      "roadWidthM": 5.81,
+      "developmentStatus": "Vacant Residential Plot",
+      "availabilityStatus": "Contact for details",
+      "price": null,
+      "priceLabel": "Contact for details",
+      "associatedBuilding": null,
+      "associatedBuildingStyle": null,
+      "verificationFlags": [
+        "Drawing prints saleable/gross area (~11.1% loading over net polygon area). Confirm FSI/carpet vs saleable area convention."
+      ]
+    },
+    {
+      "id": "PLOT-43",
+      "plotNumber": 43,
+      "label": "PLOT 43",
+      "side": "west",
+      "isIrregular": false,
+      "polygon": [
+        [
+          -3.1483,
+          13.828
+        ],
+        [
+          -16.637,
+          11.3854
+        ],
+        [
+          -18.2654,
+          20.3959
+        ],
+        [
+          -4.7767,
+          22.8386
+        ]
+      ],
+      "centroid": [
+        -10.7068,
+        17.112
+      ],
+      "roadAccessPoint": [
+        -3.9625,
+        18.3333
+      ],
+      "roadEdge": [
+        [
+          -4.7767,
+          22.8386
+        ],
+        [
+          -3.1483,
+          13.828
+        ]
+      ],
+      "frontageFt": 30.04,
+      "rearFt": 30.04,
+      "depthFt": 44.97,
+      "depthLeftFt": 44.97,
+      "depthRightFt": 44.97,
+      "frontageM": 9.157,
+      "depthM": 13.708,
+      "dimensionsLabel": "30' \u00d7 45'",
+      "areaSqFt": 1351.1,
+      "areaSqM": 125.52,
+      "drawingPrintedAreaSqFt": 1500.0,
+      "drawingPrintedAreaSqM": 139.35,
+      "facingDirection": "ESE (Road Facing)",
+      "facingCardinal": "East",
+      "roadWidthFt": 19.08,
+      "roadWidthM": 5.81,
+      "developmentStatus": "Vacant Residential Plot",
+      "availabilityStatus": "Contact for details",
+      "price": null,
+      "priceLabel": "Contact for details",
+      "associatedBuilding": null,
+      "associatedBuildingStyle": null,
+      "verificationFlags": [
+        "Drawing prints saleable/gross area (~11.1% loading over net polygon area). Confirm FSI/carpet vs saleable area convention."
+      ]
+    },
+    {
+      "id": "PLOT-44",
+      "plotNumber": 44,
+      "label": "PLOT 44",
+      "side": "west",
+      "isIrregular": false,
+      "polygon": [
+        [
+          -1.5199,
+          4.8445
+        ],
+        [
+          -15.0086,
+          2.4019
+        ],
+        [
+          -16.637,
+          11.3854
+        ],
+        [
+          -3.1483,
+          13.828
+        ]
+      ],
+      "centroid": [
+        -9.0785,
+        8.115
+      ],
+      "roadAccessPoint": [
+        -2.3341,
+        9.3362
+      ],
+      "roadEdge": [
+        [
+          -3.1483,
+          13.828
+        ],
+        [
+          -1.5199,
+          4.8445
+        ]
+      ],
+      "frontageFt": 29.95,
+      "rearFt": 29.95,
+      "depthFt": 44.97,
+      "depthLeftFt": 44.97,
+      "depthRightFt": 44.97,
+      "frontageM": 9.13,
+      "depthM": 13.708,
+      "dimensionsLabel": "30' \u00d7 45'",
+      "areaSqFt": 1347.1,
+      "areaSqM": 125.15,
+      "drawingPrintedAreaSqFt": 1500.0,
+      "drawingPrintedAreaSqM": 139.35,
+      "facingDirection": "ESE (Road Facing)",
+      "facingCardinal": "East",
+      "roadWidthFt": 19.08,
+      "roadWidthM": 5.81,
+      "developmentStatus": "Vacant Residential Plot",
+      "availabilityStatus": "Contact for details",
+      "price": null,
+      "priceLabel": "Contact for details",
+      "associatedBuilding": null,
+      "associatedBuildingStyle": null,
+      "verificationFlags": [
+        "Drawing prints saleable/gross area (~11.1% loading over net polygon area). Confirm FSI/carpet vs saleable area convention."
+      ]
+    },
+    {
+      "id": "PLOT-45",
+      "plotNumber": 45,
+      "label": "PLOT 45",
+      "side": "west",
+      "isIrregular": false,
+      "polygon": [
+        [
+          0.1086,
+          -4.166
+        ],
+        [
+          -13.3802,
+          -6.6087
+        ],
+        [
+          -15.0086,
+          2.4019
+        ],
+        [
+          -1.5199,
+          4.8445
+        ]
+      ],
+      "centroid": [
+        -7.45,
+        -0.8821
+      ],
+      "roadAccessPoint": [
+        -0.7056,
+        0.3392
+      ],
+      "roadEdge": [
+        [
+          -1.5199,
+          4.8445
+        ],
+        [
+          0.1086,
+          -4.166
+        ]
+      ],
+      "frontageFt": 30.04,
+      "rearFt": 30.04,
+      "depthFt": 44.97,
+      "depthLeftFt": 44.97,
+      "depthRightFt": 44.97,
+      "frontageM": 9.157,
+      "depthM": 13.708,
+      "dimensionsLabel": "30' \u00d7 45'",
+      "areaSqFt": 1351.1,
+      "areaSqM": 125.52,
+      "drawingPrintedAreaSqFt": 1500.0,
+      "drawingPrintedAreaSqM": 139.35,
+      "facingDirection": "ESE (Road Facing)",
+      "facingCardinal": "East",
+      "roadWidthFt": 19.08,
+      "roadWidthM": 5.81,
+      "developmentStatus": "Conceptual Demo House",
+      "availabilityStatus": "Contact for details",
+      "price": null,
+      "priceLabel": "Contact for details",
+      "associatedBuilding": "house-05",
+      "associatedBuildingStyle": "G+2 Three-Storey Contemporary Residence",
+      "verificationFlags": [
+        "Drawing prints saleable/gross area (~11.1% loading over net polygon area). Confirm FSI/carpet vs saleable area convention."
+      ]
+    },
+    {
+      "id": "PLOT-46",
+      "plotNumber": 46,
+      "label": "PLOT 46",
+      "side": "west",
+      "isIrregular": false,
+      "polygon": [
+        [
+          1.737,
+          -13.1495
+        ],
+        [
+          -11.7517,
+          -15.6192
+        ],
+        [
+          -13.3802,
+          -6.6087
+        ],
+        [
+          0.1086,
+          -4.166
+        ]
+      ],
+      "centroid": [
+        -5.8216,
+        -9.8858
+      ],
+      "roadAccessPoint": [
+        0.9228,
+        -8.6578
+      ],
+      "roadEdge": [
+        [
+          0.1086,
+          -4.166
+        ],
+        [
+          1.737,
+          -13.1495
+        ]
+      ],
+      "frontageFt": 29.95,
+      "rearFt": 30.04,
+      "depthFt": 44.98,
+      "depthLeftFt": 44.99,
+      "depthRightFt": 44.97,
+      "frontageM": 9.13,
+      "depthM": 13.711,
+      "dimensionsLabel": "30' \u00d7 45'",
+      "areaSqFt": 1349.3,
+      "areaSqM": 125.36,
+      "drawingPrintedAreaSqFt": 1500.0,
+      "drawingPrintedAreaSqM": 139.35,
+      "facingDirection": "ESE (Road Facing)",
+      "facingCardinal": "East",
+      "roadWidthFt": 19.08,
+      "roadWidthM": 5.81,
+      "developmentStatus": "Vacant Residential Plot",
+      "availabilityStatus": "Contact for details",
+      "price": null,
+      "priceLabel": "Contact for details",
+      "associatedBuilding": null,
+      "associatedBuildingStyle": null,
+      "verificationFlags": [
+        "Drawing prints saleable/gross area (~11.1% loading over net polygon area). Confirm FSI/carpet vs saleable area convention."
+      ]
+    },
+    {
+      "id": "PLOT-47",
+      "plotNumber": 47,
+      "label": "PLOT 47",
+      "side": "west",
+      "isIrregular": false,
+      "polygon": [
+        [
+          3.3654,
+          -22.16
+        ],
+        [
+          -10.1233,
+          -24.6027
+        ],
+        [
+          -11.7517,
+          -15.6192
+        ],
+        [
+          1.737,
+          -13.1495
+        ]
+      ],
+      "centroid": [
+        -4.1932,
+        -18.8828
+      ],
+      "roadAccessPoint": [
+        2.5512,
+        -17.6547
+      ],
+      "roadEdge": [
+        [
+          1.737,
+          -13.1495
+        ],
+        [
+          3.3654,
+          -22.16
+        ]
+      ],
+      "frontageFt": 30.04,
+      "rearFt": 29.95,
+      "depthFt": 44.98,
+      "depthLeftFt": 44.97,
+      "depthRightFt": 44.99,
+      "frontageM": 9.157,
+      "depthM": 13.711,
+      "dimensionsLabel": "30' \u00d7 45'",
+      "areaSqFt": 1349.3,
+      "areaSqM": 125.36,
+      "drawingPrintedAreaSqFt": 1500.0,
+      "drawingPrintedAreaSqM": 139.35,
+      "facingDirection": "ESE (Road Facing)",
+      "facingCardinal": "East",
+      "roadWidthFt": 19.08,
+      "roadWidthM": 5.81,
+      "developmentStatus": "Vacant Residential Plot",
+      "availabilityStatus": "Contact for details",
+      "price": null,
+      "priceLabel": "Contact for details",
+      "associatedBuilding": null,
+      "associatedBuildingStyle": null,
+      "verificationFlags": [
+        "Drawing prints saleable/gross area (~11.1% loading over net polygon area). Confirm FSI/carpet vs saleable area convention."
+      ]
+    },
+    {
+      "id": "PLOT-48",
+      "plotNumber": 48,
+      "label": "PLOT 48",
+      "side": "west",
+      "isIrregular": false,
+      "polygon": [
+        [
+          4.9938,
+          -31.1706
+        ],
+        [
+          -8.4949,
+          -33.6133
+        ],
+        [
+          -10.1233,
+          -24.6027
+        ],
+        [
+          3.3654,
+          -22.16
+        ]
+      ],
+      "centroid": [
+        -2.5648,
+        -27.8866
+      ],
+      "roadAccessPoint": [
+        4.1796,
+        -26.6653
+      ],
+      "roadEdge": [
+        [
+          3.3654,
+          -22.16
+        ],
+        [
+          4.9938,
+          -31.1706
+        ]
+      ],
+      "frontageFt": 30.04,
+      "rearFt": 30.04,
+      "depthFt": 44.97,
+      "depthLeftFt": 44.97,
+      "depthRightFt": 44.97,
+      "frontageM": 9.157,
+      "depthM": 13.708,
+      "dimensionsLabel": "30' \u00d7 45'",
+      "areaSqFt": 1351.1,
+      "areaSqM": 125.52,
+      "drawingPrintedAreaSqFt": 1500.0,
+      "drawingPrintedAreaSqM": 139.35,
+      "facingDirection": "ESE (Road Facing)",
+      "facingCardinal": "East",
+      "roadWidthFt": 19.08,
+      "roadWidthM": 5.81,
+      "developmentStatus": "Vacant Residential Plot",
+      "availabilityStatus": "Contact for details",
+      "price": null,
+      "priceLabel": "Contact for details",
+      "associatedBuilding": null,
+      "associatedBuildingStyle": null,
+      "verificationFlags": [
+        "Drawing prints saleable/gross area (~11.1% loading over net polygon area). Confirm FSI/carpet vs saleable area convention."
+      ]
+    },
+    {
+      "id": "PLOT-49",
+      "plotNumber": 49,
+      "label": "PLOT 49",
+      "side": "west",
+      "isIrregular": false,
+      "polygon": [
+        [
+          6.6222,
+          -40.1541
+        ],
+        [
+          -6.8665,
+          -42.5967
+        ],
+        [
+          -8.4949,
+          -33.6133
+        ],
+        [
+          4.9938,
+          -31.1706
+        ]
+      ],
+      "centroid": [
+        -0.9363,
+        -36.8837
+      ],
+      "roadAccessPoint": [
+        5.808,
+        -35.6624
+      ],
+      "roadEdge": [
+        [
+          4.9938,
+          -31.1706
+        ],
+        [
+          6.6222,
+          -40.1541
+        ]
+      ],
+      "frontageFt": 29.95,
+      "rearFt": 29.95,
+      "depthFt": 44.97,
+      "depthLeftFt": 44.97,
+      "depthRightFt": 44.97,
+      "frontageM": 9.13,
+      "depthM": 13.708,
+      "dimensionsLabel": "30' \u00d7 45'",
+      "areaSqFt": 1347.1,
+      "areaSqM": 125.15,
+      "drawingPrintedAreaSqFt": 1500.0,
+      "drawingPrintedAreaSqM": 139.35,
+      "facingDirection": "ESE (Road Facing)",
+      "facingCardinal": "East",
+      "roadWidthFt": 19.08,
+      "roadWidthM": 5.81,
+      "developmentStatus": "Vacant Residential Plot",
+      "availabilityStatus": "Contact for details",
+      "price": null,
+      "priceLabel": "Contact for details",
+      "associatedBuilding": null,
+      "associatedBuildingStyle": null,
+      "verificationFlags": [
+        "Drawing prints saleable/gross area (~11.1% loading over net polygon area). Confirm FSI/carpet vs saleable area convention."
+      ]
+    },
+    {
+      "id": "PLOT-50",
+      "plotNumber": 50,
+      "label": "PLOT 50",
+      "side": "west",
+      "isIrregular": false,
+      "polygon": [
+        [
+          8.2506,
+          -49.1646
+        ],
+        [
+          -5.2381,
+          -51.6073
+        ],
+        [
+          -6.8665,
+          -42.5967
+        ],
+        [
+          6.6222,
+          -40.1541
+        ]
+      ],
+      "centroid": [
+        0.6921,
+        -45.8807
+      ],
+      "roadAccessPoint": [
+        7.4364,
+        -44.6594
+      ],
+      "roadEdge": [
+        [
+          6.6222,
+          -40.1541
+        ],
+        [
+          8.2506,
+          -49.1646
+        ]
+      ],
+      "frontageFt": 30.04,
+      "rearFt": 30.04,
+      "depthFt": 44.97,
+      "depthLeftFt": 44.97,
+      "depthRightFt": 44.97,
+      "frontageM": 9.157,
+      "depthM": 13.708,
+      "dimensionsLabel": "30' \u00d7 45'",
+      "areaSqFt": 1351.1,
+      "areaSqM": 125.52,
+      "drawingPrintedAreaSqFt": 1500.0,
+      "drawingPrintedAreaSqM": 139.35,
+      "facingDirection": "ESE (Road Facing)",
+      "facingCardinal": "East",
+      "roadWidthFt": 19.08,
+      "roadWidthM": 5.81,
+      "developmentStatus": "Vacant Residential Plot",
+      "availabilityStatus": "Contact for details",
+      "price": null,
+      "priceLabel": "Contact for details",
+      "associatedBuilding": null,
+      "associatedBuildingStyle": null,
+      "verificationFlags": [
+        "Drawing prints saleable/gross area (~11.1% loading over net polygon area). Confirm FSI/carpet vs saleable area convention."
+      ]
+    },
+    {
+      "id": "PLOT-51",
+      "plotNumber": 51,
+      "label": "PLOT 51",
+      "side": "west",
+      "isIrregular": false,
+      "polygon": [
+        [
+          9.8791,
+          -58.1481
+        ],
+        [
+          -3.6097,
+          -60.5907
+        ],
+        [
+          -5.2381,
+          -51.6073
+        ],
+        [
+          8.2506,
+          -49.1646
+        ]
+      ],
+      "centroid": [
+        2.3205,
+        -54.8777
+      ],
+      "roadAccessPoint": [
+        9.0648,
+        -53.6564
+      ],
+      "roadEdge": [
+        [
+          8.2506,
+          -49.1646
+        ],
+        [
+          9.8791,
+          -58.1481
+        ]
+      ],
+      "frontageFt": 29.95,
+      "rearFt": 29.95,
+      "depthFt": 44.97,
+      "depthLeftFt": 44.97,
+      "depthRightFt": 44.97,
+      "frontageM": 9.13,
+      "depthM": 13.708,
+      "dimensionsLabel": "30' \u00d7 45'",
+      "areaSqFt": 1347.1,
+      "areaSqM": 125.15,
+      "drawingPrintedAreaSqFt": 1500.0,
+      "drawingPrintedAreaSqM": 139.35,
+      "facingDirection": "ESE (Road Facing)",
+      "facingCardinal": "East",
+      "roadWidthFt": 19.08,
+      "roadWidthM": 5.81,
+      "developmentStatus": "Vacant Residential Plot",
+      "availabilityStatus": "Contact for details",
+      "price": null,
+      "priceLabel": "Contact for details",
+      "associatedBuilding": null,
+      "associatedBuildingStyle": null,
+      "verificationFlags": [
+        "Drawing prints saleable/gross area (~11.1% loading over net polygon area). Confirm FSI/carpet vs saleable area convention."
+      ]
+    },
+    {
+      "id": "PLOT-52",
+      "plotNumber": 52,
+      "label": "PLOT 52",
+      "side": "west",
+      "isIrregular": false,
+      "polygon": [
+        [
+          11.5075,
+          -67.1587
+        ],
+        [
+          -1.9812,
+          -69.6013
+        ],
+        [
+          -3.6097,
+          -60.5907
+        ],
+        [
+          9.8791,
+          -58.1481
+        ]
+      ],
+      "centroid": [
+        3.9489,
+        -63.8747
+      ],
+      "roadAccessPoint": [
+        10.6933,
+        -62.6534
+      ],
+      "roadEdge": [
+        [
+          9.8791,
+          -58.1481
+        ],
+        [
+          11.5075,
+          -67.1587
+        ]
+      ],
+      "frontageFt": 30.04,
+      "rearFt": 30.04,
+      "depthFt": 44.97,
+      "depthLeftFt": 44.97,
+      "depthRightFt": 44.97,
+      "frontageM": 9.157,
+      "depthM": 13.708,
+      "dimensionsLabel": "30' \u00d7 45'",
+      "areaSqFt": 1351.1,
+      "areaSqM": 125.52,
+      "drawingPrintedAreaSqFt": 1500.0,
+      "drawingPrintedAreaSqM": 139.35,
+      "facingDirection": "ESE (Road Facing)",
+      "facingCardinal": "East",
+      "roadWidthFt": 19.08,
+      "roadWidthM": 5.81,
+      "developmentStatus": "Vacant Residential Plot",
+      "availabilityStatus": "Contact for details",
+      "price": null,
+      "priceLabel": "Contact for details",
+      "associatedBuilding": null,
+      "associatedBuildingStyle": null,
+      "verificationFlags": [
+        "Drawing prints saleable/gross area (~11.1% loading over net polygon area). Confirm FSI/carpet vs saleable area convention."
+      ]
+    },
+    {
+      "id": "PLOT-53",
+      "plotNumber": 53,
+      "label": "PLOT 53",
+      "side": "west",
+      "isIrregular": false,
+      "polygon": [
+        [
+          13.1359,
+          -76.1421
+        ],
+        [
+          -0.3528,
+          -78.5847
+        ],
+        [
+          -1.9812,
+          -69.6013
+        ],
+        [
+          11.5075,
+          -67.1587
+        ]
+      ],
+      "centroid": [
+        5.5774,
+        -72.8717
+      ],
+      "roadAccessPoint": [
+        12.3217,
+        -71.6504
+      ],
+      "roadEdge": [
+        [
+          11.5075,
+          -67.1587
+        ],
+        [
+          13.1359,
+          -76.1421
+        ]
+      ],
+      "frontageFt": 29.95,
+      "rearFt": 29.95,
+      "depthFt": 44.97,
+      "depthLeftFt": 44.97,
+      "depthRightFt": 44.97,
+      "frontageM": 9.13,
+      "depthM": 13.708,
+      "dimensionsLabel": "30' \u00d7 45'",
+      "areaSqFt": 1347.1,
+      "areaSqM": 125.15,
+      "drawingPrintedAreaSqFt": 1500.0,
+      "drawingPrintedAreaSqM": 139.35,
+      "facingDirection": "ESE (Road Facing)",
+      "facingCardinal": "East",
+      "roadWidthFt": 19.08,
+      "roadWidthM": 5.81,
+      "developmentStatus": "Conceptual Demo House",
+      "availabilityStatus": "Contact for details",
+      "price": null,
+      "priceLabel": "Contact for details",
+      "associatedBuilding": "house-06",
+      "associatedBuildingStyle": "Luxury Two-Storey Villa",
+      "verificationFlags": [
+        "Drawing prints saleable/gross area (~11.1% loading over net polygon area). Confirm FSI/carpet vs saleable area convention."
+      ]
+    },
+    {
+      "id": "PLOT-54",
+      "plotNumber": 54,
+      "label": "PLOT 54",
+      "side": "west",
+      "isIrregular": false,
+      "polygon": [
+        [
+          14.7643,
+          -85.1527
+        ],
+        [
+          1.2756,
+          -87.5953
+        ],
+        [
+          -0.3528,
+          -78.5847
+        ],
+        [
+          13.1359,
+          -76.1421
+        ]
+      ],
+      "centroid": [
+        7.2058,
+        -81.8687
+      ],
+      "roadAccessPoint": [
+        13.9501,
+        -80.6474
+      ],
+      "roadEdge": [
+        [
+          13.1359,
+          -76.1421
+        ],
+        [
+          14.7643,
+          -85.1527
+        ]
+      ],
+      "frontageFt": 30.04,
+      "rearFt": 30.04,
+      "depthFt": 44.97,
+      "depthLeftFt": 44.97,
+      "depthRightFt": 44.97,
+      "frontageM": 9.157,
+      "depthM": 13.708,
+      "dimensionsLabel": "30' \u00d7 45'",
+      "areaSqFt": 1351.1,
+      "areaSqM": 125.52,
+      "drawingPrintedAreaSqFt": 1500.0,
+      "drawingPrintedAreaSqM": 139.35,
+      "facingDirection": "ESE (Road Facing)",
+      "facingCardinal": "East",
+      "roadWidthFt": 19.08,
+      "roadWidthM": 5.81,
+      "developmentStatus": "Vacant Residential Plot",
+      "availabilityStatus": "Contact for details",
+      "price": null,
+      "priceLabel": "Contact for details",
+      "associatedBuilding": null,
+      "associatedBuildingStyle": null,
+      "verificationFlags": [
+        "Drawing prints saleable/gross area (~11.1% loading over net polygon area). Confirm FSI/carpet vs saleable area convention."
+      ]
+    },
+    {
+      "id": "PLOT-55",
+      "plotNumber": 55,
+      "label": "PLOT 55",
+      "side": "west",
+      "isIrregular": false,
+      "polygon": [
+        [
+          16.3927,
+          -94.1361
+        ],
+        [
+          2.904,
+          -96.5787
+        ],
+        [
+          1.2756,
+          -87.5953
+        ],
+        [
+          14.7643,
+          -85.1527
+        ]
+      ],
+      "centroid": [
+        8.8342,
+        -90.8657
+      ],
+      "roadAccessPoint": [
+        15.5785,
+        -89.6444
+      ],
+      "roadEdge": [
+        [
+          14.7643,
+          -85.1527
+        ],
+        [
+          16.3927,
+          -94.1361
+        ]
+      ],
+      "frontageFt": 29.95,
+      "rearFt": 29.95,
+      "depthFt": 44.97,
+      "depthLeftFt": 44.97,
+      "depthRightFt": 44.97,
+      "frontageM": 9.13,
+      "depthM": 13.708,
+      "dimensionsLabel": "30' \u00d7 45'",
+      "areaSqFt": 1347.1,
+      "areaSqM": 125.15,
+      "drawingPrintedAreaSqFt": 1500.0,
+      "drawingPrintedAreaSqM": 139.35,
+      "facingDirection": "ESE (Road Facing)",
+      "facingCardinal": "East",
+      "roadWidthFt": 19.08,
+      "roadWidthM": 5.81,
+      "developmentStatus": "Vacant Residential Plot",
+      "availabilityStatus": "Contact for details",
+      "price": null,
+      "priceLabel": "Contact for details",
+      "associatedBuilding": null,
+      "associatedBuildingStyle": null,
+      "verificationFlags": [
+        "Drawing prints saleable/gross area (~11.1% loading over net polygon area). Confirm FSI/carpet vs saleable area convention."
+      ]
+    },
+    {
+      "id": "PLOT-56",
+      "plotNumber": 56,
+      "label": "PLOT 56",
+      "side": "west",
+      "isIrregular": false,
+      "polygon": [
+        [
+          18.0212,
+          -103.1467
+        ],
+        [
+          4.5324,
+          -105.5893
+        ],
+        [
+          2.904,
+          -96.5787
+        ],
+        [
+          16.3927,
+          -94.1361
+        ]
+      ],
+      "centroid": [
+        10.4626,
+        -99.8627
+      ],
+      "roadAccessPoint": [
+        17.2069,
+        -98.6414
+      ],
+      "roadEdge": [
+        [
+          16.3927,
+          -94.1361
+        ],
+        [
+          18.0212,
+          -103.1467
+        ]
+      ],
+      "frontageFt": 30.04,
+      "rearFt": 30.04,
+      "depthFt": 44.97,
+      "depthLeftFt": 44.97,
+      "depthRightFt": 44.97,
+      "frontageM": 9.157,
+      "depthM": 13.708,
+      "dimensionsLabel": "30' \u00d7 45'",
+      "areaSqFt": 1351.1,
+      "areaSqM": 125.52,
+      "drawingPrintedAreaSqFt": 1500.0,
+      "drawingPrintedAreaSqM": 139.35,
+      "facingDirection": "ESE (Road Facing)",
+      "facingCardinal": "East",
+      "roadWidthFt": 19.08,
+      "roadWidthM": 5.81,
+      "developmentStatus": "Vacant Residential Plot",
+      "availabilityStatus": "Contact for details",
+      "price": null,
+      "priceLabel": "Contact for details",
+      "associatedBuilding": null,
+      "associatedBuildingStyle": null,
+      "verificationFlags": [
+        "Drawing prints saleable/gross area (~11.1% loading over net polygon area). Confirm FSI/carpet vs saleable area convention."
+      ]
+    },
+    {
+      "id": "PLOT-57",
+      "plotNumber": 57,
+      "label": "PLOT 57",
+      "side": "west",
+      "isIrregular": true,
+      "polygon": [
+        [
+          19.3504,
+          -110.495
+        ],
+        [
+          5.8606,
+          -112.9378
+        ],
+        [
+          4.5324,
+          -105.5893
+        ],
+        [
+          18.0212,
+          -103.1467
+        ]
+      ],
+      "centroid": [
+        11.9412,
+        -108.0422
+      ],
+      "roadAccessPoint": [
+        18.6858,
+        -106.8209
+      ],
+      "roadEdge": [
+        [
+          19.3504,
+          -110.495
+        ],
+        [
+          18.0212,
+          -103.1467
+        ]
+      ],
+      "frontageFt": 24.5,
+      "rearFt": 24.5,
+      "depthFt": 44.98,
+      "depthLeftFt": 44.97,
+      "depthRightFt": 44.98,
+      "frontageM": 7.468,
+      "depthM": 13.709,
+      "dimensionsLabel": "24'-6\" \u00d7 45'",
+      "areaSqFt": 1101.9,
+      "areaSqM": 102.37,
+      "drawingPrintedAreaSqFt": 1213.0,
+      "drawingPrintedAreaSqM": 112.69,
+      "facingDirection": "ESE (Road Facing)",
+      "facingCardinal": "East",
+      "roadWidthFt": 19.08,
+      "roadWidthM": 5.81,
+      "developmentStatus": "Vacant Residential Plot",
+      "availabilityStatus": "Contact for details",
+      "price": null,
+      "priceLabel": "Contact for details",
+      "associatedBuilding": null,
+      "associatedBuildingStyle": null,
+      "verificationFlags": [
+        "Plots 57 & 58 share a combined outer polyline in PDF vector stream; split along printed 24'-6\" frontage/rear dimension. Verify exact dividing line with surveyor.",
+        "Irregular corner/boundary plot \u2014 verify all 4 boundary lengths against stamped AutoCAD DWG.",
+        "Drawing prints saleable/gross area (~11.1% loading over net polygon area). Confirm FSI/carpet vs saleable area convention."
+      ]
+    },
+    {
+      "id": "PLOT-58",
+      "plotNumber": 58,
+      "label": "PLOT 58",
+      "side": "west",
+      "isIrregular": true,
+      "polygon": [
+        [
+          20.4366,
+          -116.4997
+        ],
+        [
+          7.4364,
+          -121.6564
+        ],
+        [
+          5.8606,
+          -112.9378
+        ],
+        [
+          19.3504,
+          -110.495
+        ]
+      ],
+      "centroid": [
+        13.271,
+        -115.3972
+      ],
+      "roadAccessPoint": [
+        19.8935,
+        -113.4974
+      ],
+      "roadEdge": [
+        [
+          20.4366,
+          -116.4997
+        ],
+        [
+          19.3504,
+          -110.495
+        ]
+      ],
+      "frontageFt": 20.02,
+      "rearFt": 29.07,
+      "depthFt": 45.43,
+      "depthLeftFt": 44.98,
+      "depthRightFt": 45.88,
+      "frontageM": 6.102,
+      "depthM": 13.847,
+      "dimensionsLabel": "20' \u00d7 45'-5\"",
+      "areaSqFt": 1104.0,
+      "areaSqM": 102.56,
+      "drawingPrintedAreaSqFt": 1213.0,
+      "drawingPrintedAreaSqM": 112.69,
+      "facingDirection": "ESE (Road Facing)",
+      "facingCardinal": "East",
+      "roadWidthFt": 19.08,
+      "roadWidthM": 5.81,
+      "developmentStatus": "Vacant Residential Plot",
+      "availabilityStatus": "Contact for details",
+      "price": null,
+      "priceLabel": "Contact for details",
+      "associatedBuilding": null,
+      "associatedBuildingStyle": null,
+      "verificationFlags": [
+        "Plots 57 & 58 share a combined outer polyline in PDF vector stream; split along printed 24'-6\" frontage/rear dimension. Verify exact dividing line with surveyor.",
+        "Irregular corner/boundary plot \u2014 verify all 4 boundary lengths against stamped AutoCAD DWG.",
+        "Drawing prints saleable/gross area (~11.1% loading over net polygon area). Confirm FSI/carpet vs saleable area convention."
+      ]
+    }
+  ]
+}
